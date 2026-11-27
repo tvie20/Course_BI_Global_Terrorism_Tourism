@@ -1,0 +1,49 @@
+# 1. User specified exclusions (Báo cáo, tài liệu nội bộ, video demo, tệp nén)
+3. Bonus.docx
+10.txt
+10.zip
+demo.mp4
+huongdan.docx
+report.pdf
+
+# 2. Large Data Files (Tệp dữ liệu lớn - Vượt quá giới hạn 100MB của GitHub)
+# Đã có link tải trực tiếp từ Google Drive trong README.md
+*.csv
+*.xlsx
+*.xls
+*.zip
+*.7z
+*.rar
+
+# 3. Environment & Security Secrets (Bảo mật API Key & Mật khẩu DB)
+.env
+.env.local
+*.env
+
+# 4. Python Environment & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+
+# 5. Visual Studio & SSIS Build / User Configurations
+.vs/
+*.user
+*.suo
+*.dtlog
+*.tmp
+bin/
+obj/
+
+# 6. Operating System & Editor Files
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.log

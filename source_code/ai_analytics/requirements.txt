@@ -1,0 +1,5 @@
+google-genai
+pyodbc
+python-dotenv
+pandas
+streamlit
