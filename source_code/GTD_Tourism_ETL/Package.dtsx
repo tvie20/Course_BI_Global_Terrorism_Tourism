@@ -12,8 +12,8 @@
   DTS:MaxConcurrentExecutables="2"
   DTS:ObjectName="Package"
   DTS:PackageType="5"
-  DTS:VersionBuild="74"
-  DTS:VersionGUID="{5B08D127-A1F1-47AF-8601-DAFB895AB9E3}">
+  DTS:VersionBuild="77"
+  DTS:VersionGUID="{793A99CA-CE18-4AA9-82AB-8987D9165F39}">
   <DTS:Property
     DTS:Name="PackageFormatVersion">8</DTS:Property>
   <DTS:ConnectionManagers>
@@ -31,7 +31,7 @@
           DTS:RowDelimiter=""
           DTS:TextQualifier="_x0022_"
           DTS:CodePage="1252"
-          DTS:ConnectionString="D:\US\BI\Nhóm\SEMINAR\3. Bonus\source_code\GTD_Tourism_ETL\globalterrorismdb_0718dist.csv">
+          DTS:ConnectionString="D:\US\BI\Nhóm\SEMINAR\3. Bonus\source_code\GTD_Tourism_ETL\gtd_demo.csv">
           <DTS:FlatFileColumns>
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -39,7 +39,7 @@
               DTS:DataType="20"
               DTS:TextQualified="True"
               DTS:ObjectName="eventid"
-              DTS:DTSID="{C4798F9C-066F-46AE-BD1A-24ECF05CDA75}"
+              DTS:DTSID="{020FAF36-D161-4738-B4F8-29851238233C}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -47,7 +47,7 @@
               DTS:DataType="2"
               DTS:TextQualified="True"
               DTS:ObjectName="iyear"
-              DTS:DTSID="{8F1F99FC-99C7-407A-982E-30CB0A7104C7}"
+              DTS:DTSID="{22278018-2933-4C53-901A-D9EBD56A5174}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -55,7 +55,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="imonth"
-              DTS:DTSID="{563F43AB-025F-4F0C-B8BB-19D11F3FED92}"
+              DTS:DTSID="{36EE3238-AC24-4751-BB4E-22F8C117F18C}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -63,7 +63,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="iday"
-              DTS:DTSID="{C6E1131D-7C0F-49EA-B18B-952599B7EE8E}"
+              DTS:DTSID="{F4F3574A-353C-4706-BD0C-0EE38A95D0EF}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -72,7 +72,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="approxdate"
-              DTS:DTSID="{47B66C67-E022-46CA-A224-33D570D7E48B}"
+              DTS:DTSID="{D830DC14-A111-42D0-8601-79A005CB7E54}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -80,7 +80,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="extended"
-              DTS:DTSID="{88E3129E-D33C-4F63-97E1-24CCDD6B6D4A}"
+              DTS:DTSID="{EBFD3BF8-B011-4C99-8A53-665A8772BAE6}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -89,7 +89,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="resolution"
-              DTS:DTSID="{9C73E400-4C30-426C-82FA-12EB52E3498E}"
+              DTS:DTSID="{48EF1A79-CE09-4D01-AFFD-32A24FB8E43E}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -97,7 +97,7 @@
               DTS:DataType="2"
               DTS:TextQualified="True"
               DTS:ObjectName="country"
-              DTS:DTSID="{797C3F8C-641B-482B-96A7-5F425D40A90C}"
+              DTS:DTSID="{4F5B0B27-87D8-4517-BDD7-929794272E31}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -106,7 +106,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="country_txt"
-              DTS:DTSID="{6DD7CA84-249B-4D50-9607-8AFE8574F238}"
+              DTS:DTSID="{6DDD8783-96B8-4C23-A21C-F481B302A353}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -114,7 +114,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="region"
-              DTS:DTSID="{CF9FF65F-F3BD-448B-ABC9-B7C0771F4449}"
+              DTS:DTSID="{86F76EF7-69A6-49BB-B83C-C8F1D774FC70}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -123,7 +123,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="region_txt"
-              DTS:DTSID="{50D6E55C-E891-492F-AF7E-441FF6A01CC4}"
+              DTS:DTSID="{5D00577E-0E7B-47B9-9A7E-CE99CDB26742}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -132,7 +132,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="provstate"
-              DTS:DTSID="{D95099B1-CDA4-4905-90DB-2D1F15EC0319}"
+              DTS:DTSID="{C14A6578-D985-4DCC-BE5C-F339B5753030}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -141,7 +141,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="city"
-              DTS:DTSID="{4DC04C73-9ADC-42C8-AA75-DF04C5B7289C}"
+              DTS:DTSID="{EED2B179-FDFC-4399-9744-77BA560D21D3}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -149,7 +149,7 @@
               DTS:DataType="4"
               DTS:TextQualified="True"
               DTS:ObjectName="latitude"
-              DTS:DTSID="{44936A77-6948-4F91-B186-49F10F1DBBC0}"
+              DTS:DTSID="{3D1E6B88-A710-42A6-A018-247909C70240}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -157,7 +157,7 @@
               DTS:DataType="4"
               DTS:TextQualified="True"
               DTS:ObjectName="longitude"
-              DTS:DTSID="{A49534AF-90EB-49A2-AA12-7487604FDE90}"
+              DTS:DTSID="{6E163AB2-6E58-43AE-8D54-B517AE025B3A}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -165,7 +165,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="specificity"
-              DTS:DTSID="{3C7DA776-9410-49D6-B23B-E61B9BAD36DB}"
+              DTS:DTSID="{D6087696-2BF6-44A9-81D0-7A6C133F4FC8}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -173,7 +173,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="vicinity"
-              DTS:DTSID="{3A88E8D4-86F5-4176-A622-001A998011C7}"
+              DTS:DTSID="{1A3E9D76-5734-406B-80E3-DD7CF0C56B4F}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -182,7 +182,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="location"
-              DTS:DTSID="{D0412CDC-8834-4A85-9296-06F0504CCA20}"
+              DTS:DTSID="{FA402805-32CE-4947-AC5D-36C482FC6F6E}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -191,7 +191,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="summary"
-              DTS:DTSID="{59ABF6E4-67FD-4EC6-8D82-92F3709FC4CF}"
+              DTS:DTSID="{4E627DE3-A65F-461C-B61C-7C45C620AAFA}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -199,7 +199,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="crit1"
-              DTS:DTSID="{14720ADA-434C-40D6-8372-62AE2D7301A6}"
+              DTS:DTSID="{1464DF04-4383-4930-AAD8-8E494683F35F}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -207,7 +207,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="crit2"
-              DTS:DTSID="{40CBF8AD-9D90-45BB-B628-35724CA23A3B}"
+              DTS:DTSID="{99AD3BEC-1804-4F98-9D8F-B82E93F6B672}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -215,7 +215,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="crit3"
-              DTS:DTSID="{3492FB91-6FA3-415B-98F6-45665594CF44}"
+              DTS:DTSID="{9B4E956B-2F24-4C14-A84B-D334A39D8E72}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -223,7 +223,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="doubtterr"
-              DTS:DTSID="{5AC63438-737D-4906-941E-318AAD989168}"
+              DTS:DTSID="{18A6477C-E349-4D17-8086-0E2D8924B085}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -231,7 +231,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="alternative"
-              DTS:DTSID="{0391BEF4-B52A-44C5-816E-683370983D6F}"
+              DTS:DTSID="{AA0E3B66-E21C-4BFE-8699-078D19CE034B}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -240,7 +240,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="alternative_txt"
-              DTS:DTSID="{9EC96C1F-2779-4825-8D82-B9383290E11F}"
+              DTS:DTSID="{83C3FA4B-E7A8-496E-8391-0EF7BBB0E285}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -248,7 +248,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="multiple"
-              DTS:DTSID="{2C6F787A-4CC0-4B68-94F8-AF2A83456B70}"
+              DTS:DTSID="{C8A0E2F4-A1DC-4BDB-BE27-17CA5B823648}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -256,7 +256,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="success"
-              DTS:DTSID="{24B947F1-89D5-4CDC-881C-8E040AEE08DF}"
+              DTS:DTSID="{F37BDFC4-7F66-46C6-B090-2AC651D9D1AF}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -264,7 +264,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="suicide"
-              DTS:DTSID="{F207D615-9781-41CE-B10B-39A20153C1EC}"
+              DTS:DTSID="{8F49C3CF-D60E-42F8-91AC-2A628A4F2C0E}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -272,7 +272,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="attacktype1"
-              DTS:DTSID="{D91D1834-075D-4616-A7C7-F9EED7722806}"
+              DTS:DTSID="{75A9B024-AADD-4F34-9D7B-13CC4181C115}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -281,7 +281,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="attacktype1_txt"
-              DTS:DTSID="{34DCFF27-9455-4556-A777-F8D98CBD4ED8}"
+              DTS:DTSID="{68413C46-871B-4A57-A188-831FAF00E66C}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -289,7 +289,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="attacktype2"
-              DTS:DTSID="{B0699E9E-1473-4470-B26B-9341CA3FDF06}"
+              DTS:DTSID="{A9885BC6-E946-4640-BED7-B6F5AF3F2162}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -298,7 +298,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="attacktype2_txt"
-              DTS:DTSID="{E8F3A06D-9CB4-484A-95A1-420000B286E3}"
+              DTS:DTSID="{B3C4D017-E6B6-4710-9582-7F38B49DB9CA}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -306,7 +306,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="attacktype3"
-              DTS:DTSID="{5B8D1824-B324-478E-8AC6-EDA213296198}"
+              DTS:DTSID="{7F898218-4705-44CE-9BDA-9FA3089E8A63}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -314,7 +314,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="attacktype3_txt"
-              DTS:DTSID="{A4264A90-F172-4121-B117-4EFFCB962DBD}"
+              DTS:DTSID="{25C3FDDB-E829-4E7F-8441-D6CF7FABB38C}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -322,7 +322,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="targtype1"
-              DTS:DTSID="{61B3C5D9-8C27-4115-8C45-D4816885D436}"
+              DTS:DTSID="{E7BC3FF3-3874-4F95-BFC5-0F4321564CF3}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -331,7 +331,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="targtype1_txt"
-              DTS:DTSID="{67E47FA8-3BB2-449C-AADF-022D830E36D4}"
+              DTS:DTSID="{AE84732B-DC4E-4E44-BEBB-007BDE8C74BB}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -339,7 +339,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="targsubtype1"
-              DTS:DTSID="{3A08325B-EE3F-4BCB-A1CF-EB029011E5FB}"
+              DTS:DTSID="{AD7CDB3C-7E65-4442-9F82-B64A36C132CC}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -348,7 +348,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="targsubtype1_txt"
-              DTS:DTSID="{6EDE2F79-DF0B-4C24-AFF7-764AF761D563}"
+              DTS:DTSID="{4192A292-761D-4DA3-A7D9-814FE560322D}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -357,7 +357,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="corp1"
-              DTS:DTSID="{C8DD8DEE-B927-40BF-A63D-2DA17B5E6D14}"
+              DTS:DTSID="{6A91079C-07AE-4829-BC0A-A60972FD2630}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -366,7 +366,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="target1"
-              DTS:DTSID="{03EC1236-8BDE-4EEA-9BD3-2142487AA884}"
+              DTS:DTSID="{6DD3796A-7C46-40C6-94E0-E938400919D5}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -374,7 +374,7 @@
               DTS:DataType="2"
               DTS:TextQualified="True"
               DTS:ObjectName="natlty1"
-              DTS:DTSID="{A2361667-0E6F-48DF-9973-BA009F21EC04}"
+              DTS:DTSID="{41DB209F-42EB-470A-A6BA-E66D445E185B}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -383,7 +383,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="natlty1_txt"
-              DTS:DTSID="{9B519486-1E3E-4B01-B359-45A7405593E7}"
+              DTS:DTSID="{508CF17A-25EE-4BD7-873B-1CEB32037D96}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -391,7 +391,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="targtype2"
-              DTS:DTSID="{9710E7C6-33D2-49AB-AD24-B3B2C0BDAA73}"
+              DTS:DTSID="{FC5985CC-2A1A-4E68-977D-DED7B3378671}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -400,7 +400,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="targtype2_txt"
-              DTS:DTSID="{4B78BA53-4C01-4A46-8EBE-76E9FDB1E307}"
+              DTS:DTSID="{E99E60FB-D43C-4DD8-8377-13754E7EF849}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -408,7 +408,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="targsubtype2"
-              DTS:DTSID="{BAD88E87-C503-4CBC-A467-2046F114F336}"
+              DTS:DTSID="{348A9534-9ED3-4059-B5AB-4D26E29E34E5}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -417,7 +417,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="targsubtype2_txt"
-              DTS:DTSID="{929264FB-7C7D-4A30-B9DE-D9939A0E3C54}"
+              DTS:DTSID="{890D1B85-CBFC-404A-8501-E1B6A7948EEC}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -426,7 +426,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="corp2"
-              DTS:DTSID="{90985812-D4C5-4819-B964-3715899DD903}"
+              DTS:DTSID="{8E2807C3-EEF3-408B-A66A-E54CC9471988}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -435,7 +435,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="target2"
-              DTS:DTSID="{1616116B-DDC1-4283-B98C-5399A1BD4871}"
+              DTS:DTSID="{943B2086-D4F1-4D5A-B2D8-E5BE5980146E}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -443,7 +443,7 @@
               DTS:DataType="2"
               DTS:TextQualified="True"
               DTS:ObjectName="natlty2"
-              DTS:DTSID="{A722B1CA-F8B4-40F8-96B9-FA0BF592B0C5}"
+              DTS:DTSID="{3C1BC0F9-7951-4FA2-BE4D-E088E1972CB3}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -452,7 +452,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="natlty2_txt"
-              DTS:DTSID="{4BC9E0C5-0B44-4FDA-970F-AF4DC08F2114}"
+              DTS:DTSID="{5F1717F0-C002-447A-88A3-7489235C4D7D}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -460,7 +460,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="targtype3"
-              DTS:DTSID="{BD6DF7D6-10B0-4071-BEE4-C073B4626BF4}"
+              DTS:DTSID="{062E3D91-2418-4359-82B7-A90A1531FD9C}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -468,7 +468,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="targtype3_txt"
-              DTS:DTSID="{BDCE92BB-2CC6-4FE4-94B5-054330E9924E}"
+              DTS:DTSID="{7C085E0D-9619-4D5C-8095-2C4B57FC245F}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -476,7 +476,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="targsubtype3"
-              DTS:DTSID="{3DB1BB0F-2352-41F0-8E36-585A39C29314}"
+              DTS:DTSID="{12D5A4F2-0A03-4045-800A-08E1C6925D40}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -484,7 +484,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="targsubtype3_txt"
-              DTS:DTSID="{B6B67980-7548-41A4-BC10-674F4B401F0B}"
+              DTS:DTSID="{9A4CAF0D-BFDA-449A-90C6-8E1926B0F5A0}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -492,7 +492,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="corp3"
-              DTS:DTSID="{B3388F90-036E-4CA6-AE5F-BAEB9A807052}"
+              DTS:DTSID="{D98A68E8-9AE0-4ECF-A51B-4DFDDAB0B132}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -500,7 +500,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="target3"
-              DTS:DTSID="{124CF2B7-15E4-4551-B448-7C7BE172283A}"
+              DTS:DTSID="{9E1F51D4-2FE1-417B-BDFB-C6DF94C869B3}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -508,7 +508,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="natlty3"
-              DTS:DTSID="{CF2C8503-2D54-435C-93B0-D1094E7D3494}"
+              DTS:DTSID="{9A09BFBC-7D5C-487C-9B95-E2C2D31CE5A6}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -516,7 +516,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="natlty3_txt"
-              DTS:DTSID="{A030A005-8363-4859-998C-FAFE1C6A143F}"
+              DTS:DTSID="{DF944933-E3DA-4434-8021-08479C801852}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -525,7 +525,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="gname"
-              DTS:DTSID="{4299640D-E642-4A4B-9CC8-A38FADBE3C23}"
+              DTS:DTSID="{B2D0FC33-9976-4FD1-9769-9F724C49CDC3}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -533,7 +533,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="gsubname"
-              DTS:DTSID="{944FFF00-D6B6-4BBE-8E5C-D6579B0EBB38}"
+              DTS:DTSID="{1BFF1A02-5EFF-477E-B8EA-8C1F4F1252A7}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -542,7 +542,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="gname2"
-              DTS:DTSID="{AC30D0F2-D8DC-403B-8C08-E8B40A0ED941}"
+              DTS:DTSID="{7045BCD7-3B41-4E73-8AE2-F881BC8CB4D0}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -550,7 +550,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="gsubname2"
-              DTS:DTSID="{30C1CC84-8A0F-45CC-AF75-856F5279FFCE}"
+              DTS:DTSID="{66A2905A-3BBE-4F90-B045-6CDDD1633DB8}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -558,7 +558,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="gname3"
-              DTS:DTSID="{DE3E0E75-2A35-48D6-953E-1DE2261EEFE4}"
+              DTS:DTSID="{77D322EF-53A2-4B8B-A6F7-B2D841626019}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -566,7 +566,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="gsubname3"
-              DTS:DTSID="{9497AE5D-535D-4CB1-A438-285426CDAB8B}"
+              DTS:DTSID="{06EE54E1-E388-4901-B267-F2E66C1DF67C}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -575,7 +575,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="motive"
-              DTS:DTSID="{50E78E9B-7699-4A1A-A5AA-196FABAF4BBA}"
+              DTS:DTSID="{B2AE5378-E560-444D-B0B1-40DE0116C3C4}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -583,7 +583,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="guncertain1"
-              DTS:DTSID="{A62D591B-32F5-44EA-985B-CACE251FB577}"
+              DTS:DTSID="{0CAFEA40-92E1-42AD-ADA5-6B85B3EFC687}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -591,7 +591,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="guncertain2"
-              DTS:DTSID="{AA58F7B2-4B53-4E81-AD8E-A86ADA1B4FD5}"
+              DTS:DTSID="{CFD190F8-17D8-4853-B551-12FE99E4A5DA}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -599,7 +599,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="guncertain3"
-              DTS:DTSID="{C4695D5F-B4F5-4AFA-B950-2FD326D2EA8E}"
+              DTS:DTSID="{4B17DA58-604D-48D2-A9AE-B75DE9B06567}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -607,7 +607,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="individual"
-              DTS:DTSID="{F822E79A-4E59-4F31-B627-EB0FE18611A0}"
+              DTS:DTSID="{4BEBAB67-C060-4E42-B848-F0050B182F61}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -615,7 +615,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="nperps"
-              DTS:DTSID="{3E3DE20D-9208-43A1-AA03-3B5D94270E86}"
+              DTS:DTSID="{68C7A4E7-5B24-4036-84F0-579A888A5688}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -623,7 +623,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="nperpcap"
-              DTS:DTSID="{E27A6B79-7761-452A-9BB6-5BCE718C2BFE}"
+              DTS:DTSID="{13871C8E-8517-4FED-832F-1470D0AEED95}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -631,7 +631,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="claimed"
-              DTS:DTSID="{6112CD29-FEDF-4F4E-BE74-16A65764655F}"
+              DTS:DTSID="{C59C9E75-5C83-4D0C-912C-17878E6FA73D}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -639,7 +639,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="claimmode"
-              DTS:DTSID="{75F36D5F-BF05-4CFE-8FB7-07F29D2CB50B}"
+              DTS:DTSID="{1A438406-02BF-471B-B87B-8B1CD7ACCA37}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -648,7 +648,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="claimmode_txt"
-              DTS:DTSID="{A839397E-186E-48D3-8284-F3A917E5B19A}"
+              DTS:DTSID="{869FF1DC-0305-4501-AAFF-533355CC901B}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -656,7 +656,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="claim2"
-              DTS:DTSID="{5169C2C1-8F5A-4529-8160-5815CC0E149A}"
+              DTS:DTSID="{AF6656B0-703D-4666-B553-D401EE401245}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -664,7 +664,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="claimmode2"
-              DTS:DTSID="{B9C83C7F-7740-4F46-BB20-640349134A9B}"
+              DTS:DTSID="{9BC5023C-5B57-4DEC-93CA-11E75F45ED24}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -672,7 +672,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="claimmode2_txt"
-              DTS:DTSID="{CD3C8175-E11A-4B25-99A1-5EB9C3CF1F9E}"
+              DTS:DTSID="{23EE3153-8422-4DA7-913D-D0C2F4583A18}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -680,7 +680,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="claim3"
-              DTS:DTSID="{642523E8-B600-4410-9675-CFACEB1C934B}"
+              DTS:DTSID="{569D9EB1-3C51-48B8-89EF-0A20826DB590}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -688,7 +688,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="claimmode3"
-              DTS:DTSID="{E0CE2EEF-4CD9-4F0F-AE4A-89931D5DA3D3}"
+              DTS:DTSID="{1C130CEC-3EB7-4F1B-844F-0A801B506053}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -696,7 +696,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="claimmode3_txt"
-              DTS:DTSID="{1A0184FE-8367-47EB-B957-AD16E4109461}"
+              DTS:DTSID="{587478C7-C3E7-4788-90A2-D9EC396B0EBE}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -704,7 +704,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="compclaim"
-              DTS:DTSID="{26340CDE-6375-4F7F-B927-2CAE580BC794}"
+              DTS:DTSID="{71A2AC87-F489-4C17-9229-D3DDEC016343}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -712,7 +712,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="weaptype1"
-              DTS:DTSID="{B4C281A2-FC86-40F7-975F-7B337BBD936C}"
+              DTS:DTSID="{53790BD5-A90A-40C2-B051-2D11D6B4BD36}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -721,7 +721,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="weaptype1_txt"
-              DTS:DTSID="{6DDF5F8B-E002-4B7E-8DD8-BD10DC464E77}"
+              DTS:DTSID="{64389942-EABD-443B-9FEC-61D0EC277CF7}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -729,7 +729,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="weapsubtype1"
-              DTS:DTSID="{72719958-9532-42CD-B652-8DBC81F89A55}"
+              DTS:DTSID="{1563AAFC-E15B-420D-B7D0-560B0E385828}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -738,7 +738,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="weapsubtype1_txt"
-              DTS:DTSID="{DBBBA2F3-69EA-4871-B40E-C01913C96B10}"
+              DTS:DTSID="{3E92CC31-5325-4374-B125-0D9317C23C7D}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -746,7 +746,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="weaptype2"
-              DTS:DTSID="{EDB46113-14AB-4663-AB4A-A4F5283D7798}"
+              DTS:DTSID="{5D524293-3A38-4065-BCB3-765904753F83}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -755,7 +755,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="weaptype2_txt"
-              DTS:DTSID="{1D2772D8-E3D9-49CC-977A-08EB3D4587EE}"
+              DTS:DTSID="{654E6A1F-5038-45E2-9476-DCC4EEF59C02}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -763,7 +763,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="weapsubtype2"
-              DTS:DTSID="{E367881B-60E2-4DBC-AE39-95E7671D6182}"
+              DTS:DTSID="{7B86FA44-3D39-432E-AA16-453D0C3CFD11}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -772,7 +772,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="weapsubtype2_txt"
-              DTS:DTSID="{9D08450D-165B-4C84-9777-0FF32F23DDE6}"
+              DTS:DTSID="{B69B160B-5FFF-4A44-8679-F089D348F1C1}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -780,7 +780,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="weaptype3"
-              DTS:DTSID="{A6F97C1E-9A22-4156-B293-56435139950D}"
+              DTS:DTSID="{E648ED00-DF59-4FB6-8296-8FE0E3D32DF3}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -788,7 +788,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="weaptype3_txt"
-              DTS:DTSID="{AF6D9572-495E-4382-93CF-B678828DE146}"
+              DTS:DTSID="{1953039E-9074-4812-8048-44FC2A389D64}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -796,7 +796,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="weapsubtype3"
-              DTS:DTSID="{F9DC40DC-C46F-4ECA-9674-F2844B1D9280}"
+              DTS:DTSID="{22DCA6A6-524A-4CEF-ADB1-5E3087CD1391}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -805,7 +805,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="weapsubtype3_txt"
-              DTS:DTSID="{503EFC83-A54B-4C72-A388-246C5BC82742}"
+              DTS:DTSID="{9B88051F-1707-42F5-B751-DEE8E480CAC2}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -813,7 +813,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="weaptype4"
-              DTS:DTSID="{00E533EB-FD8D-41A1-B87D-8B7B614E66F4}"
+              DTS:DTSID="{E8D9B86B-BCC4-44EF-A939-E9A969EF8A46}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -821,7 +821,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="weaptype4_txt"
-              DTS:DTSID="{02940500-3783-4E7A-BC6E-DD1D7A72D035}"
+              DTS:DTSID="{2074C938-A8CF-4814-9B1B-F074B0CA6533}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -829,7 +829,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="weapsubtype4"
-              DTS:DTSID="{23F0ADCE-F013-47C9-B135-EBDC3428E05D}"
+              DTS:DTSID="{2CC77F0F-35B3-4DE5-AB05-055202B703EB}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -837,7 +837,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="weapsubtype4_txt"
-              DTS:DTSID="{69DC2EF7-A3F9-46EA-BE27-90EB33D55AB5}"
+              DTS:DTSID="{3A808A0B-26D3-49A7-B381-370C70F54E48}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -846,7 +846,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="weapdetail"
-              DTS:DTSID="{79D236FF-68C5-4BB7-BE0E-29E704D9644F}"
+              DTS:DTSID="{A3073C15-4EFC-43EC-BDC0-1B119C8264FD}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -854,7 +854,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="nkill"
-              DTS:DTSID="{69C2BD44-6FFE-4055-A91A-729D66E8A35F}"
+              DTS:DTSID="{C4DF775B-FA7D-432E-A70C-C6C36FA53BA4}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -862,7 +862,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="nkillus"
-              DTS:DTSID="{680452E9-0D4C-45A9-B282-59896EC6F2A5}"
+              DTS:DTSID="{85994765-657F-4C3C-B484-ED2FC360E1BA}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -870,7 +870,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="nkillter"
-              DTS:DTSID="{09B4B935-08AA-49A8-A525-2FA5232A5CE0}"
+              DTS:DTSID="{42442C9A-EE0E-4FF0-9480-735716F79073}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -878,7 +878,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="nwound"
-              DTS:DTSID="{473E3CBF-3029-40AB-9FAA-471A25E50836}"
+              DTS:DTSID="{366CF1B1-B9E0-458B-A888-2602B56F67FE}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -886,7 +886,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="nwoundus"
-              DTS:DTSID="{4A77F3B1-8B5B-4871-91C5-110E9379FDD7}"
+              DTS:DTSID="{E5E76DD7-60F4-4730-A7B3-1E7A6AD98B57}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -894,7 +894,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="nwoundte"
-              DTS:DTSID="{18CCA67A-7633-4487-A91A-A3079599104B}"
+              DTS:DTSID="{21D3F83D-08BD-42E4-9F1D-A81D31B4C3F4}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -902,7 +902,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="property"
-              DTS:DTSID="{D51CDDE6-FCB5-4989-BCF6-547420020EF4}"
+              DTS:DTSID="{96A974EC-4D0F-4342-8394-83E2A238AE13}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -910,7 +910,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="propextent"
-              DTS:DTSID="{3B767BA0-25AF-4E33-AE46-41A73C3BEB1C}"
+              DTS:DTSID="{F25AFE80-0E1A-46A4-81E9-80C54604A592}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -919,7 +919,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="propextent_txt"
-              DTS:DTSID="{16C97E39-7D28-42E7-8D8B-481FF7B4A1A0}"
+              DTS:DTSID="{18E1AE29-0431-49AD-8D0F-8CE1ACAF440A}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -927,7 +927,7 @@
               DTS:DataType="3"
               DTS:TextQualified="True"
               DTS:ObjectName="propvalue"
-              DTS:DTSID="{DA2D92CA-D17F-4E56-ABDB-B1454E204EEF}"
+              DTS:DTSID="{EB10A82C-64AC-4211-B675-06CF4D31A7D2}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -936,7 +936,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="propcomment"
-              DTS:DTSID="{BEFB2C39-68B7-489B-A4B5-EBBB79582F76}"
+              DTS:DTSID="{5CC9B0FE-05CF-47CA-AE21-33B051F2DCA1}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -944,7 +944,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="ishostkid"
-              DTS:DTSID="{11A765B2-37FA-43AC-98D5-FBC9E0DF9256}"
+              DTS:DTSID="{07C616CA-CB92-40DB-AA78-D3F1AA0447C3}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -952,7 +952,7 @@
               DTS:DataType="2"
               DTS:TextQualified="True"
               DTS:ObjectName="nhostkid"
-              DTS:DTSID="{2EC9A10A-6B73-4384-BAA6-80606373BA73}"
+              DTS:DTSID="{293366F4-43F5-4383-A4A9-C4B672B67281}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -960,7 +960,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="nhostkidus"
-              DTS:DTSID="{604BDBA2-D1A4-4682-8DBE-833CC54726C8}"
+              DTS:DTSID="{2DA4938A-93AE-49CD-AB3D-8164B123B3A1}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -968,7 +968,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="nhours"
-              DTS:DTSID="{E3023C85-3D05-47B6-AEF4-28A054F12E5D}"
+              DTS:DTSID="{5407088A-3C8F-4D37-A932-37BE443A3B57}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -976,7 +976,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="ndays"
-              DTS:DTSID="{1D807C98-AB17-4A6A-85D6-0B3769281D4B}"
+              DTS:DTSID="{FD0DE739-7928-47C7-A3B1-7C76F45A61AD}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -985,7 +985,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="divert"
-              DTS:DTSID="{0058A56C-D610-488E-8503-E44278BF7C18}"
+              DTS:DTSID="{7DD7B436-1141-4E2A-9A17-3D5D52317F36}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -994,7 +994,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="kidhijcountry"
-              DTS:DTSID="{A2941F07-0F9C-4089-9F81-817ED144F150}"
+              DTS:DTSID="{C8985094-D050-41B0-9F68-7201C5D317AC}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1002,7 +1002,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="ransom"
-              DTS:DTSID="{184BE18B-AB2E-4E43-A77A-28379E2480BC}"
+              DTS:DTSID="{485B40BE-F239-484E-B983-FF6AE5A24AAA}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1010,7 +1010,7 @@
               DTS:DataType="3"
               DTS:TextQualified="True"
               DTS:ObjectName="ransomamt"
-              DTS:DTSID="{2E753C87-3522-448A-84AB-CEC64CD83987}"
+              DTS:DTSID="{6C64985A-9CF2-49D4-A04B-50A8321CB9C8}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1018,7 +1018,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="ransomamtus"
-              DTS:DTSID="{6294FF23-ACAF-4725-AD78-11F7608797F1}"
+              DTS:DTSID="{ECBAA79F-38B5-422D-B333-3B7728700D49}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1026,7 +1026,7 @@
               DTS:DataType="3"
               DTS:TextQualified="True"
               DTS:ObjectName="ransompaid"
-              DTS:DTSID="{C9088E89-5DC4-42A9-8D39-E74F579F60C9}"
+              DTS:DTSID="{40FF13E4-EC2A-4C52-BBA7-7F30F7DC89E7}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1034,7 +1034,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="ransompaidus"
-              DTS:DTSID="{BF6F4EE1-3EA8-4116-97C9-FD78628D0377}"
+              DTS:DTSID="{093A54EB-F96F-4999-8DF5-867EF83DBB3C}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1042,7 +1042,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="ransomnote"
-              DTS:DTSID="{18933BAA-EAF0-4E19-972C-638F8266A531}"
+              DTS:DTSID="{6471DECD-598D-4246-88ED-C96338ED6528}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1050,7 +1050,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="hostkidoutcome"
-              DTS:DTSID="{C3A63EE4-85DE-4259-883B-2416EA74EC8F}"
+              DTS:DTSID="{3941CC41-D744-4C31-9F53-DDE6B25DF79E}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1059,7 +1059,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="hostkidoutcome_txt"
-              DTS:DTSID="{5B3D07DC-44C6-43C9-BE32-AAA3936640A4}"
+              DTS:DTSID="{55361039-3835-4026-B06E-3F61AC630A7F}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1067,7 +1067,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="nreleased"
-              DTS:DTSID="{673EFE90-513A-47FC-B670-E44128F88856}"
+              DTS:DTSID="{32F6DF13-0BC6-470D-BD9E-2D3F21E16034}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1076,7 +1076,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="addnotes"
-              DTS:DTSID="{134C6104-5B24-4E75-82A2-B02CB81B77A7}"
+              DTS:DTSID="{7C665402-732A-468F-AF5F-FA8808EE1341}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1085,7 +1085,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="scite1"
-              DTS:DTSID="{39DA02C4-4CFB-4D1C-BDEE-21C7DF0800B2}"
+              DTS:DTSID="{E3409466-3F90-4674-8168-C38A402DCD0C}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1094,7 +1094,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="scite2"
-              DTS:DTSID="{AB3101F6-672B-4249-96A6-B4B990604AF9}"
+              DTS:DTSID="{5B7066AD-DF56-4B5D-97F9-ABDF4E901D81}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1103,7 +1103,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="scite3"
-              DTS:DTSID="{7A6BF137-A33F-49E6-95FB-617361CD0E69}"
+              DTS:DTSID="{C5DF2323-E68F-4DBB-AE39-06ED555107F0}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1112,7 +1112,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="dbsource"
-              DTS:DTSID="{AC391E6B-4C43-43C3-AE97-4849E60FABC6}"
+              DTS:DTSID="{B16907F0-2050-435F-A99C-549803C7BDDB}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1120,7 +1120,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="INT_LOG"
-              DTS:DTSID="{212D12D1-D61B-4117-BB0D-2A061766DB66}"
+              DTS:DTSID="{E141A8DF-9910-465A-9FEB-1F28BBBB85D3}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1128,7 +1128,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="INT_IDEO"
-              DTS:DTSID="{C4A582AD-11F4-486C-98F1-2676F3EEE685}"
+              DTS:DTSID="{90790563-F29A-43E4-B9DD-C14AA5BB7D00}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1136,7 +1136,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="INT_MISC"
-              DTS:DTSID="{B882AEF3-0FFF-4B63-9655-92E2D6E747F0}"
+              DTS:DTSID="{FD309AC5-6B32-48AC-B24F-2ECA09E10CB9}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1144,7 +1144,7 @@
               DTS:DataType="16"
               DTS:TextQualified="True"
               DTS:ObjectName="INT_ANY"
-              DTS:DTSID="{973B217E-CD19-48D6-8784-FB231383236A}"
+              DTS:DTSID="{EAF2F15E-0D36-4CBB-8163-95E2890DDE2B}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1153,7 +1153,7 @@
               DTS:DataType="129"
               DTS:TextQualified="True"
               DTS:ObjectName="related"
-              DTS:DTSID="{B994979E-0734-43B4-9AE6-730DD8DAF866}"
+              DTS:DTSID="{8401F297-B550-4874-9271-C5338911EE44}"
               DTS:CreationName="" />
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
@@ -1161,7 +1161,7 @@
               DTS:DataType="7"
               DTS:TextQualified="True"
               DTS:ObjectName="LastModifiedDate"
-              DTS:DTSID="{2066064C-6247-4552-BFF6-DB7D233B2241}"
+              DTS:DTSID="{20C51254-B7B6-40D0-A558-27F3B55F2131}"
               DTS:CreationName="" />
           </DTS:FlatFileColumns>
         </DTS:ConnectionManager>
@@ -12345,7 +12345,7 @@ WHERE LastModifiedDate &gt; ? AND LastModifiedDate &lt;= ?</property>
       <DTS:ObjectData>
         <SQLTask:SqlTaskData
           SQLTask:Connection="{4012E65D-E235-4F5F-A2A3-7745970FB1F5}"
-          SQLTask:SqlStatementSource="SELECT TOP 1 ISNULL(LSET, '1970-01-01') AS LSET, DATEADD(minute, 10, GETDATE()) AS CET &#xA;FROM dbo.ETL_Metadata &#xA;WHERE PackageName = 'GTD_FULL_DDS_ETL';"
+          SQLTask:SqlStatementSource="SELECT '1970-01-01' AS LSET, DATEADD(day, 1, GETDATE()) AS CET &#xA;FROM dbo.ETL_Metadata &#xA;WHERE PackageName = 'GTD_FULL_DDS_ETL';"
           SQLTask:ResultType="ResultSetType_SingleRow" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
           <SQLTask:ResultBinding
             SQLTask:ResultName="0"
@@ -17884,6 +17884,22 @@ GROUP BY
       </DTS:Executables>
     </DTS:Executable>
     <DTS:Executable
+      DTS:refId="Package\SQL_APPLY_DQ_RULES"
+      DTS:CreationName="Microsoft.ExecuteSQLTask"
+      DTS:Description="Áp bộ rule chất lượng dữ liệu (bad_data)"
+      DTS:DTSID="{6AB19FEB-973C-41D3-B22E-A4557971817F}"
+      DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="SQL_APPLY_DQ_RULES"
+      DTS:ThreadHint="0">
+      <DTS:Variables />
+      <DTS:ObjectData>
+        <SQLTask:SqlTaskData
+          SQLTask:Connection="{4012E65D-E235-4F5F-A2A3-7745970FB1F5}"
+          SQLTask:SqlStatementSource="EXEC dbo.usp_ETL_Apply_DQ_Rules;" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+      </DTS:ObjectData>
+    </DTS:Executable>
+    <DTS:Executable
       DTS:refId="Package\SQL_LOG_START"
       DTS:CreationName="Microsoft.ExecuteSQLTask"
       DTS:Description="Execute SQL Task"
@@ -17967,7 +17983,7 @@ GROUP BY
       <DTS:ObjectData>
         <SQLTask:SqlTaskData
           SQLTask:Connection="{4012E65D-E235-4F5F-A2A3-7745970FB1F5}"
-          SQLTask:SqlStatementSource="UPDATE dbo.ETL_Metadata&#xA;SET LSET = ?, CET = ?&#xA;WHERE PackageName = 'GTD_FULL_DDS_ETL';" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
+          SQLTask:SqlStatementSource="UPDATE dbo.ETL_Metadata&#xA;SET LSET = '1970-01-01', CET = GETDATE()&#xA;WHERE PackageName = 'GTD_FULL_DDS_ETL';" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
           <SQLTask:ParameterBinding
             SQLTask:ParameterName="0"
             SQLTask:DtsVariableName="User::var_CET"
@@ -18000,7 +18016,7 @@ GROUP BY
       DTS:From="Package\DFT_CSV_TO_STAGING"
       DTS:LogicalAnd="True"
       DTS:ObjectName="Constraint 1"
-      DTS:To="Package\INITIAL_LSET_CET" />
+      DTS:To="Package\SQL_APPLY_DQ_RULES" />
     <DTS:PrecedenceConstraint
       DTS:refId="Package.PrecedenceConstraints[Constraint 2]"
       DTS:CreationName=""
@@ -18041,6 +18057,14 @@ GROUP BY
       DTS:LogicalAnd="True"
       DTS:ObjectName="Constraint 6"
       DTS:To="Package\UPDATE_LSET" />
+    <DTS:PrecedenceConstraint
+      DTS:refId="Package.PrecedenceConstraints[Constraint DQ]"
+      DTS:CreationName=""
+      DTS:DTSID="{ACC4462A-C356-4E64-8534-CC146DAE5362}"
+      DTS:From="Package\SQL_APPLY_DQ_RULES"
+      DTS:LogicalAnd="True"
+      DTS:ObjectName="Constraint DQ"
+      DTS:To="Package\INITIAL_LSET_CET" />
   </DTS:PrecedenceConstraints>
   <DTS:EventHandlers>
     <DTS:EventHandler
@@ -18116,19 +18140,19 @@ GROUP BY
         <NodeLayout
           Size="191,41.5"
           Id="Package\DFT_CSV_TO_STAGING"
-          TopLeft="394.8214294119,204.749999820529" />
+          TopLeft="396.3214294119,171.999999820529" />
         <NodeLayout
           Size="245.5,41.5"
           Id="Package\DFT_FACT_TERRORISM_INCIDENT"
-          TopLeft="375.964286165501,753.617646398249" />
+          TopLeft="375.964286165501,779.242646398249" />
         <NodeLayout
           Size="204,41.5"
           Id="Package\EST_TRUNCATE_STAGING"
-          TopLeft="386.607143680127,116.044117545342" />
+          TopLeft="388.732143680127,91.419117545342" />
         <NodeLayout
-          Size="169,41.5"
+          Size="169.5,42"
           Id="Package\INITIAL_LSET_CET"
-          TopLeft="400.892857996253,294.220587977398" />
+          TopLeft="400.892857996253,319.845587977398" />
         <NodeLayout
           Size="166.5,41.5"
           Id="Package\SEQ_LOAD_DIMENSIONS\DFT_DIM_ATTACK"
@@ -18163,33 +18187,37 @@ GROUP BY
           PanelSize="444,290"
           Size="444,333"
           Id="Package\SEQ_LOAD_DIMENSIONS"
-          TopLeft="270.000000574759,379.294117314593" />
+          TopLeft="270.000000574759,404.919117314593" />
+        <NodeLayout
+          Size="206,41.5"
+          Id="Package\SQL_APPLY_DQ_RULES"
+          TopLeft="390.0714294119,247.75" />
         <NodeLayout
           Size="160,41.5"
           Id="Package\SQL_LOG_START"
-          TopLeft="407.142858009557,34.4117646757191" />
+          TopLeft="409.267858009557,9.1617646757191" />
         <NodeLayout
           Size="173,41.5"
           Id="Package\SQL_LOG_SUCCESS"
-          TopLeft="406.2500008648,836.794117149365" />
+          TopLeft="406.2500008648,862.419117149365" />
         <NodeLayout
           Size="146.5,41.5"
           Id="Package\UPDATE_LSET"
-          TopLeft="424.24285764235,919.502940741618" />
+          TopLeft="424.24285764235,945.127940741618" />
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint]"
-          TopLeft="489.514286546014,157.644117545342">
+          TopLeft="491.276786546014,132.919117545342">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,47.1058822751875"
+              EndConnector="0,39.080882275187"
               Start="0,0"
-              End="0,39.6058822751875">
+              End="0,31.580882275187">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,39.6058822751875" />
+                    End="0,31.580882275187" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -18200,18 +18228,18 @@ GROUP BY
         </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 1]"
-          TopLeft="487.857143704076,246.349999820529">
+          TopLeft="492.4464294119,213.499999820529">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,47.8705881568692"
+              EndConnector="0,34.250000179471"
               Start="0,0"
-              End="0,40.3705881568692">
+              End="0,26.750000179471">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,40.3705881568692" />
+                    End="0,26.750000179471" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -18222,18 +18250,18 @@ GROUP BY
         </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 2]"
-          TopLeft="488.646429285506,335.820587977398">
+          TopLeft="488.821429285506,361.845587977398">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,43.4735293371946"
+              EndConnector="0,43.073529337195"
               Start="0,0"
-              End="0,35.9735293371946">
+              End="0,35.573529337195">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,35.9735293371946" />
+                    End="0,35.573529337195" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -18244,7 +18272,7 @@ GROUP BY
         </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 3]"
-          TopLeft="495.38214337013,712.094117314593">
+          TopLeft="495.38214337013,737.719117314593">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -18266,7 +18294,7 @@ GROUP BY
         </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 4]"
-          TopLeft="495.70714351515,795.217646398249">
+          TopLeft="495.70714351515,820.842646398249">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -18288,18 +18316,18 @@ GROUP BY
         </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 5]"
-          TopLeft="487.875000844842,76.0117646757191">
+          TopLeft="490.000000844842,50.6617646757191">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="0,40.0323528696225"
+              EndConnector="0,40.7573528696229"
               Start="0,0"
-              End="0,32.5323528696225">
+              End="0,33.2573528696229">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,32.5323528696225" />
+                    End="0,33.2573528696229" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -18310,7 +18338,7 @@ GROUP BY
         </EdgeLayout>
         <EdgeLayout
           Id="Package.PrecedenceConstraints[Constraint 6]"
-          TopLeft="495.046429253575,878.394117149365">
+          TopLeft="495.046429253575,904.019117149365">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
@@ -18322,6 +18350,28 @@ GROUP BY
                   Capacity="5">
                   <mssgle:LineSegment
                     End="0,33.6088235922526" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package.PrecedenceConstraints[Constraint DQ]"
+          TopLeft="489.357143704077,289.25">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,30.595587977398"
+              Start="0,0"
+              End="0,23.095587977398">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,23.095587977398" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
@@ -18456,7 +18506,7 @@ GROUP BY
         <NodeLayout
           Size="140,41.5"
           Id="Package\DFT_FACT_TERRORISM_INCIDENT\LKP_ATTACK"
-          TopLeft="403.615378601047,304.923072544428" />
+          TopLeft="399.115378601047,304.923072544428" />
         <NodeLayout
           Size="152,41.5"
           Id="Package\DFT_FACT_TERRORISM_INCIDENT\LKP_LOCATION"
@@ -18464,11 +18514,11 @@ GROUP BY
         <NodeLayout
           Size="144,41.5"
           Id="Package\DFT_FACT_TERRORISM_INCIDENT\LKP_WEAPON"
-          TopLeft="532.07691514836,401.076917265471" />
+          TopLeft="398.07691514836,397.576917265471" />
         <NodeLayout
           Size="168,41.5"
           Id="Package\DFT_FACT_TERRORISM_INCIDENT\LKP_NATIONALITY"
-          TopLeft="519.92306916645,595.999991678275" />
+          TopLeft="387.42306916645,596.999991678275" />
         <NodeLayout
           Size="161.5,41.5"
           Id="Package\DFT_FACT_TERRORISM_INCIDENT\OLE_DB_SOURCE"
@@ -18480,7 +18530,7 @@ GROUP BY
         <NodeLayout
           Size="140,41.5"
           Id="Package\DFT_FACT_TERRORISM_INCIDENT\LKP_TARGET"
-          TopLeft="535.153838179432,207.692304597451" />
+          TopLeft="397.653838179432,212.192304597451" />
         <NodeLayout
           Size="139,41.5"
           Id="Package\DFT_FACT_TERRORISM_INCIDENT\Row Count 1"
@@ -18503,145 +18553,97 @@ GROUP BY
           TopLeft="3.99999993122476,797.307684672566" />
         <EdgeLayout
           Id="Package\DFT_FACT_TERRORISM_INCIDENT.Paths[Lookup Match Output3]"
-          TopLeft="604.07691514836,442.676917265471">
+          TopLeft="472.923070054788,439.076917265471">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-128.307690187143,53.7846139632737"
+              EndConnector="0,57.384613963273"
               Start="0,0"
-              End="-128.307690187143,46.2846139632737">
+              End="0,49.884613963273">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,15.1999994039535" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,15.1999994039535"
-                    Point2="0,19.1999994039535"
-                    Point3="-4,19.1999994039535" />
-                  <mssgle:LineSegment
-                    End="-124.307690187143,19.1999994039535" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-124.307690187143,19.1999994039535"
-                    Point2="-128.307690187143,19.1999994039535"
-                    Point3="-128.307690187143,23.1999994039535" />
-                  <mssgle:LineSegment
-                    End="-128.307690187143,46.2846139632737" />
+                    End="0,49.884613963273" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="-112.345231812322,24.1999994039535,96.3827734375,11.609375"
+              BoundingBox="-48.19138671875,19.1376194816365,96.3827734375,11.609375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
           Id="Package\DFT_FACT_TERRORISM_INCIDENT.Paths[Lookup Match Output2]"
-          TopLeft="473.615378601047,346.523072544428">
+          TopLeft="469.596146874703,346.423072544428">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="130.461536547313,54.5538447210428"
+              EndConnector="0,51.153844721043"
               Start="0,0"
-              End="130.461536547313,47.0538447210428">
+              End="0,43.653844721043">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,16.3538455406064" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,16.3538455406064"
-                    Point2="0,20.3538455406064"
-                    Point3="4,20.3538455406064" />
-                  <mssgle:LineSegment
-                    End="126.461536547313,20.3538455406064" />
-                  <mssgle:CubicBezierSegment
-                    Point1="126.461536547313,20.3538455406064"
-                    Point2="130.461536547313,20.3538455406064"
-                    Point3="130.461536547313,24.3538455406064" />
-                  <mssgle:LineSegment
-                    End="130.461536547313,47.0538447210428" />
+                    End="0,43.653844721043" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="17.0393815549065,25.3538455406064,96.3827734375,11.609375"
+              BoundingBox="-48.19138671875,16.0222348605215,96.3827734375,11.609375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
           Id="Package\DFT_FACT_TERRORISM_INCIDENT.Paths[Lookup Match Output1]"
-          TopLeft="605.153838179432,249.292304597451">
+          TopLeft="468.384608390239,253.692304597451">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-131.538459578385,55.6307679469769"
+              EndConnector="0,51.230767946977"
               Start="0,0"
-              End="-131.538459578385,48.1307679469769">
+              End="0,43.730767946977">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,16.8923071535735" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,16.8923071535735"
-                    Point2="0,20.8923071535735"
-                    Point3="-4,20.8923071535735" />
-                  <mssgle:LineSegment
-                    End="-127.538459578385,20.8923071535735" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-127.538459578385,20.8923071535735"
-                    Point2="-131.538459578385,20.8923071535735"
-                    Point3="-131.538459578385,24.8923071535735" />
-                  <mssgle:LineSegment
-                    End="-131.538459578385,48.1307679469769" />
+                    End="0,43.730767946977" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="-113.960616507943,25.8923071535735,96.3827734375,11.609375"
+              BoundingBox="-48.19138671875,16.0606964734885,96.3827734375,11.609375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
           Id="Package\DFT_FACT_TERRORISM_INCIDENT.Paths[Lookup Match Output]"
-          TopLeft="470.384609507826,154.676921391945">
+          TopLeft="469.019223843629,154.576921391945">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="134.769228671606,53.0153832055054"
+              EndConnector="0,57.615383205506"
               Start="0,0"
-              End="134.769228671606,45.5153832055054">
+              End="0,50.115383205506">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,17.1230762983743" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,17.1230762983743"
-                    Point2="0,21.1230762983743"
-                    Point3="4,21.1230762983743" />
-                  <mssgle:LineSegment
-                    End="130.769228671606,21.1230762983743" />
-                  <mssgle:CubicBezierSegment
-                    Point1="130.769228671606,21.1230762983743"
-                    Point2="134.769228671606,21.1230762983743"
-                    Point3="134.769228671606,25.1230762983743" />
-                  <mssgle:LineSegment
-                    End="134.769228671606,45.5153832055054" />
+                    End="0,50.115383205506" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="19.193227617053,26.1230762983743,96.3827734375,11.609375"
+              BoundingBox="-48.19138671875,19.253004102753,96.3827734375,11.609375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -18785,73 +18787,49 @@ GROUP BY
         </EdgeLayout>
         <EdgeLayout
           Id="Package\DFT_FACT_TERRORISM_INCIDENT.Paths[Lookup Match Output5]"
-          TopLeft="603.92306916645,637.599991678275">
+          TopLeft="472.663454756141,638.499991678275">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="-129.969228820617,53.0153843975978"
+              EndConnector="0,52.1153843975979"
               Start="0,0"
-              End="-129.969228820617,45.5153843975978">
+              End="0,44.6153843975979">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,14.8153846211156" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,14.8153846211156"
-                    Point2="0,18.8153846211156"
-                    Point3="-4,18.8153846211156" />
-                  <mssgle:LineSegment
-                    End="-125.969228820617,18.8153846211156" />
-                  <mssgle:CubicBezierSegment
-                    Point1="-125.969228820617,18.8153846211156"
-                    Point2="-129.969228820617,18.8153846211156"
-                    Point3="-129.969228820617,22.8153846211156" />
-                  <mssgle:LineSegment
-                    End="-129.969228820617,45.5153843975978" />
+                    End="0,44.6153843975979" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="-113.176001129059,23.8153846211156,96.3827734375,11.609375"
+              BoundingBox="-48.19138671875,16.503004698799,96.3827734375,11.609375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout
           Id="Package\DFT_FACT_TERRORISM_INCIDENT.Paths[Lookup Match Output4]"
-          TopLeft="475.769224961217,538.061531228744">
+          TopLeft="473.596147063833,537.961531228744">
           <EdgeLayout.Curve>
             <mssgle:Curve
               StartConnector="{assembly:Null}"
-              EndConnector="128.153844205233,57.9384604495305"
+              EndConnector="0,59.038460449531"
               Start="0,0"
-              End="128.153844205233,50.4384604495305">
+              End="0,51.538460449531">
               <mssgle:Curve.Segments>
                 <mssgle:SegmentCollection
                   Capacity="5">
                   <mssgle:LineSegment
-                    End="0,18.8153841626186" />
-                  <mssgle:CubicBezierSegment
-                    Point1="0,18.8153841626186"
-                    Point2="0,22.8153841626186"
-                    Point3="4,22.8153841626186" />
-                  <mssgle:LineSegment
-                    End="124.153844205233,22.8153841626186" />
-                  <mssgle:CubicBezierSegment
-                    Point1="124.153844205233,22.8153841626186"
-                    Point2="128.153844205233,22.8153841626186"
-                    Point3="128.153844205233,26.8153841626186" />
-                  <mssgle:LineSegment
-                    End="128.153844205233,50.4384604495305" />
+                    End="0,51.538460449531" />
                 </mssgle:SegmentCollection>
               </mssgle:Curve.Segments>
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
             <mssgm:EdgeLabel
-              BoundingBox="15.8855353838665,27.8153841626186,96.3827734375,11.609375"
+              BoundingBox="-48.19138671875,19.9645427247655,96.3827734375,11.609375"
               RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
@@ -19240,7 +19218,9 @@ GROUP BY
             </mssgle:Curve>
           </EdgeLayout.Curve>
           <EdgeLayout.Labels>
-            <EdgeLabelCollection />
+            <mssgm:EdgeLabel
+              BoundingBox="0,0,0,0"
+              RelativePosition="Any" />
           </EdgeLayout.Labels>
         </EdgeLayout>
         <EdgeLayout

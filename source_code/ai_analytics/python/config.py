@@ -45,6 +45,17 @@ Tables and Columns:
 8. data_warehouse.Dim_Nationality (
    NationalityKey INT, NationalityID INT, NationalityName NVARCHAR
 )
+9. dbo.bad_data (dòng dữ liệu bị loại khỏi ETL)
+   (BadDataID BIGINT, LogID INT, RuleCode VARCHAR, RuleName NVARCHAR, EventID BIGINT,
+   IYear INT, CountryTxt NVARCHAR, GName NVARCHAR, RejectReason NVARCHAR, RejectedAt DATETIME)
+10. dbo.ETL_DQ_Result (kết quả từng rule mỗi lần chạy)
+   (RuleCode VARCHAR, RuleName NVARCHAR, Action VARCHAR, RowsChecked INT, RowsFailed INT,
+   Outcome NVARCHAR, ExecutedAt DATETIME)
+11. dbo.KPI_Definition (định nghĩa KPI có phiên bản; EffectiveTo IS NULL = đang dùng)
+   (KPICode VARCHAR, Version INT, KPIName NVARCHAR, Expression NVARCHAR, Description NVARCHAR,
+   ChangeNote NVARCHAR, EffectiveFrom DATETIME, EffectiveTo DATETIME)
+12. dbo.KPI_Result (giá trị KPI theo từng phiên bản định nghĩa)
+   (KPICode VARCHAR, Version INT, KPIValue DECIMAL, CalculatedAt DATETIME)
 
 Rules:
 - Use T-SQL syntax (TOP N instead of LIMIT).

@@ -53,10 +53,10 @@ flowchart TD
 ├── demo.mp4                            # Video ghi hình demo toàn bộ hệ thống
 ├── GTD_Tourism_SemanticModel.pbix       # File Power BI tập trung (3 dashboard phân tích + 1 dashboard giám sát ETL)
 ├── sql_script/
-│   ├── init_gtd_tourism_dw.sql         # Script tạo CSDL GTD_Tourism_DW, Staging, View và Star Schema
-│   ├── ssis_logging.sql                # Script tạo bảng log thực thi dbo.ETL_Execution_Log
-│   ├── Create_Job_GTD_ETL.sql          # Script tạo Job tự động hóa trên SQL Server Agent
-│   └── test.sql                        # Script kiểm thử toàn diện phục vụ nghiệm thu và demo
+│   ├── 01_init_gtd_tourism_dw.sql      # Script tạo CSDL GTD_Tourism_DW, Staging, View, Star Schema và Logging
+│   ├── 02_init_dq_and_kpi.sql          # Script khởi tạo khung Data Quality (16 rules) & Configurable KPI (8 KPIs) trong DW
+│   ├── 03_create_job_gtd_etl.sql       # Script tạo Job tự động hóa trên SQL Server Agent
+│   └── 04_test.sql                     # Script kiểm thử và đối soát toàn diện phục vụ nghiệm thu và demo
 ├── source_code/
 │   └── GTD_Tourism_ETL/                # Dự án SSIS ETL
 │       ├── globalterrorismdb_0718dist.csv  # Tệp dữ liệu nguồn đặt tại đây (~104 MB)
@@ -84,16 +84,10 @@ flowchart TD
 
 ### 3.2. Cấu hình cơ sở dữ liệu (SQL Server)
 1. Mở SSMS, mở và thực thi lần lượt các tệp script trong thư mục `sql_script/`:
-   * [sql_script/init_gtd_tourism_dw.sql](sql_script/init_gtd_tourism_dw.sql): Khởi tạo database `GTD_Tourism_DW`, schemas, bảng staging, view và 8 bảng Star Schema.
-   * [sql_script/ssis_logging.sql](sql_script/ssis_logging.sql): Khởi tạo bảng ghi vết `dbo.ETL_Execution_Log`.
+   * [sql_script/01_init_gtd_tourism_dw.sql](sql_script/01_init_gtd_tourism_dw.sql): Khởi tạo database `GTD_Tourism_DW`, schemas, bảng staging, view, 8 bảng Star Schema và bảng log `dbo.ETL_Execution_Log`.
+   * [sql_script/02_init_dq_and_kpi.sql](sql_script/02_init_dq_and_kpi.sql): Tinh chỉnh CSDL, khởi tạo khung Data Quality (16 rules), Configurable KPIs (8 định nghĩa Version 1) và thủ tục áp rule.
+   * [sql_script/03_create_job_gtd_etl.sql](sql_script/03_create_job_gtd_etl.sql): (Tùy chọn) Khởi tạo SQL Server Agent Job `JOB_GTD_Tourism_ETL_Incremental` tự động hóa định kỳ.
    * [ai_analytics/sql/create_ai_insights_table.sql](ai_analytics/sql/create_ai_insights_table.sql): Khởi tạo bảng lưu trữ `data_warehouse.AI_Analytics_Insights`.
-2. **Cấu hình tối ưu chống treo luồng (bắt buộc)**:
-   Chạy lệnh sau trong SSMS để tránh lỗi deadlock song song (`CXSYNC_PORT`):
-   ```sql
-   USE [GTD_Tourism_DW];
-   ALTER DATABASE SCOPED CONFIGURATION SET MAXDOP = 1;
-   GO
-   ```
 
 ### 3.3. Cấu hình tệp dữ liệu và dự án SSIS
 1. Tải tệp `globalterrorismdb_0718dist.csv` từ link Google Drive và đặt vào thư mục:
@@ -129,7 +123,7 @@ Bạn có thể chạy quy trình ETL theo một trong hai cách:
   * Mở gói [Package.dtsx](source_code/GTD_Tourism_ETL/Package.dtsx) trong Visual Studio, nhấn **Start (F5)**.
   * Quá trình nạp sẽ thực thi tự động qua các bước: ghi log bắt đầu $\rightarrow$ nạp 181.691 dòng vào staging $\rightarrow$ nạp song song 7 Dimension $\rightarrow$ nạp Fact $\rightarrow$ cập nhật log thành công.
 * **Cách 2: Chạy tự động qua SQL Server Agent Job**
-  * Mở và chạy script [sql_script/Create_Job_GTD_ETL.sql](sql_script/Create_Job_GTD_ETL.sql) để tạo job `JOB_GTD_Tourism_ETL_Incremental`.
+  * Mở và chạy script [sql_script/03_create_job_gtd_etl.sql](sql_script/03_create_job_gtd_etl.sql) để tạo job `JOB_GTD_Tourism_ETL_Incremental`.
   * Trong SSMS, mở mục **SQL Server Agent** $\rightarrow$ **Jobs** $\rightarrow$ click chuột phải vào job $\rightarrow$ chọn **Start Job at Step...**.
 
 ### 4.2. Khám phá báo cáo phân tích nghiệp vụ trên Power BI
@@ -180,7 +174,7 @@ Dashboard giám sát vận hành đã được **tích hợp tập trung ngay tr
 ## 5. Đối soát số liệu và xử lý sự cố thường gặp
 
 ### 5.1. Bảng đối soát số lượng bản ghi chuẩn (Benchmark)
-Sau khi chạy ETL, mở SSMS và thực thi tệp [sql_script/test.sql](sql_script/test.sql) để kiểm tra:
+Sau khi chạy ETL, mở SSMS và thực thi tệp [sql_script/04_test.sql](sql_script/04_test.sql) để kiểm tra:
 
 | Bảng dữ liệu | Số dòng thực tế | Ý nghĩa kiểm toán |
 | :--- | :---: | :--- |

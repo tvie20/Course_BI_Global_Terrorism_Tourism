@@ -47,3 +47,6 @@ Thumbs.db
 Desktop.ini
 .DS_Store
 *.log
+
+# 7. Tệp dữ liệu demo kiểm thử (nhỏ 12KB, đưa lên git để clone về chạy demo được ngay)
+!source_code/GTD_Tourism_ETL/gtd_demo.csv

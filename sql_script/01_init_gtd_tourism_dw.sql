@@ -10,6 +10,10 @@ GO
 USE [GTD_Tourism_DW];
 GO
 
+-- Cấu hình chống deadlock đa luồng SSIS
+ALTER DATABASE SCOPED CONFIGURATION SET MAXDOP = 1;
+GO
+
 -- KHỞI TẠO CÁC SCHEMA
 IF NOT EXISTS (SELECT * FROM sys.schemas WHERE name = 'staging')
     EXEC('CREATE SCHEMA [staging]');
@@ -57,7 +61,7 @@ GO
 
 -- BẢNG TẦNG STAGING (staging.gtd_raw)
 CREATE TABLE staging.gtd_raw (
-    eventid BIGINT NOT NULL,
+    eventid BIGINT NULL, -- Cho phép NULL để Rule R01 bắt được dòng rác
     iyear INT NULL,
     imonth INT NULL,
     iday INT NULL,
@@ -377,4 +381,25 @@ CREATE TABLE data_warehouse.Fact_Terrorism_Incident (
     CONSTRAINT FK_Fact_Attack FOREIGN KEY (AttackKey) REFERENCES data_warehouse.Dim_Attack(AttackKey),
     CONSTRAINT FK_Fact_Perpetrator FOREIGN KEY (PerpetratorKey) REFERENCES data_warehouse.Dim_Perpetrator(PerpetratorKey)
 );
+GO
+
+-- BẢNG NHẬT KÝ THỰC THI SSIS (dbo.ETL_Execution_Log)
+IF OBJECT_ID('dbo.ETL_Execution_Log', 'U') IS NULL
+BEGIN
+    CREATE TABLE dbo.ETL_Execution_Log (
+        LogID INT IDENTITY(1,1) NOT NULL CONSTRAINT PK_ETL_Execution_Log PRIMARY KEY,
+        PackageName NVARCHAR(255) NOT NULL,
+        ExecutionStartTime DATETIME NOT NULL,
+        ExecutionEndTime DATETIME NULL,
+        DurationSeconds INT NULL,
+        RowsExtracted INT NOT NULL CONSTRAINT DF_Log_RowsExtracted DEFAULT 0,
+        RowsFactInserted INT NOT NULL CONSTRAINT DF_Log_RowsFactInserted DEFAULT 0,
+        RowsFactUpdated INT NOT NULL CONSTRAINT DF_Log_RowsFactUpdated DEFAULT 0,
+        RowsFactDeleted INT NOT NULL CONSTRAINT DF_Log_RowsFactDeleted DEFAULT 0,
+        RowsRejected INT NULL CONSTRAINT DF_Log_RowsRejected DEFAULT 0,
+        Status NVARCHAR(20) NOT NULL,
+        FailedTaskName NVARCHAR(255) NULL,
+        ErrorMessage NVARCHAR(MAX) NULL
+    );
+END
 GO
