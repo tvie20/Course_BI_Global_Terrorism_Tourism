@@ -56,7 +56,7 @@ CREATE TABLE dbo.ETL_Metadata (
 );
 
 INSERT INTO dbo.ETL_Metadata (PackageName, LSET, CET)
-VALUES ('GTD_FULL_DDS_ETL', '1970-01-01', GETDATE());
+VALUES ('GTD_FULL_DDS_ETL', '1970-01-01', '1970-01-01'); -- CET = 1970 => lan chay dau: CET = hien tai; dat CET = moc cat (qua khu) de nap full den moc do
 GO
 
 -- BẢNG TẦNG STAGING (staging.gtd_raw)
@@ -196,7 +196,7 @@ CREATE TABLE staging.gtd_raw (
     INT_ANY INT NULL,
     related NVARCHAR(255) NULL,
     divert NVARCHAR(255) NULL,
-    LastModifiedDate DATETIME NOT NULL DEFAULT GETDATE()
+    LastModifiedDate DATETIME NULL DEFAULT GETDATE() -- lay tu cot LastModifiedDate cua nguon; 'NA'/trong => NULL => view vw_* dung GETDATE()
 );
 GO
 
@@ -373,6 +373,7 @@ CREATE TABLE data_warehouse.Fact_Terrorism_Incident (
     IsInternational BIT NULL DEFAULT 0,
     IsForeignTarget BIT NULL DEFAULT 0,
     IsHostageKidnapping BIT NULL DEFAULT 0,
+    ModifiedDate DATETIME NOT NULL DEFAULT GETDATE(),
     CONSTRAINT FK_Fact_Date FOREIGN KEY (DateKey) REFERENCES data_warehouse.Dim_Date(DateKey),
     CONSTRAINT FK_Fact_Location FOREIGN KEY (LocationKey) REFERENCES data_warehouse.Dim_Location(LocationKey),
     CONSTRAINT FK_Fact_Target FOREIGN KEY (TargetKey) REFERENCES data_warehouse.Dim_Target(TargetKey),

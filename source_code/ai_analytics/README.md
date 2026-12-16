@@ -180,7 +180,7 @@ python -m streamlit run python/app_streamlit.py
 * **Tính năng `Verify Source Metrics JSON` (Minh chứng đối soát):** 
   * Mỗi khối phân tích đều có nút popover này.
   * Khi bấm vào, một hộp thoại JSON bung ra hiển thị toàn bộ các chỉ số gốc được trích xuất từ Data Warehouse tại thời điểm sinh báo cáo.
-  * Bạn có thể đối chiếu trực tiếp từng con số (ví dụ: tổng 181.691 sự cố, 935.738 thương vong, tỷ lệ thành công 88.9%) với các thẻ KPI trên Power BI để khẳng định AI **không tự suy diễn số liệu (Hallucination-free)**.
+  * Bạn có thể đối chiếu trực tiếp từng con số (ví dụ: tổng 181.691 sự cố, 935.738 thương vong, tỷ lệ thành công 88,96%) với các thẻ KPI trên Power BI để khẳng định AI **không tự suy diễn số liệu (Hallucination-free)**.
 
 ---
 

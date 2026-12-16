@@ -612,7 +612,7 @@
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
               DTS:ColumnDelimiter="_x002C_"
-              DTS:DataType="16"
+              DTS:DataType="3"
               DTS:TextQualified="True"
               DTS:ObjectName="nperps"
               DTS:DTSID="{68C7A4E7-5B24-4036-84F0-579A888A5688}"
@@ -620,7 +620,7 @@
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
               DTS:ColumnDelimiter="_x002C_"
-              DTS:DataType="16"
+              DTS:DataType="5"
               DTS:TextQualified="True"
               DTS:ObjectName="nperpcap"
               DTS:DTSID="{13871C8E-8517-4FED-832F-1470D0AEED95}"
@@ -851,7 +851,7 @@
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
               DTS:ColumnDelimiter="_x002C_"
-              DTS:DataType="16"
+              DTS:DataType="3"
               DTS:TextQualified="True"
               DTS:ObjectName="nkill"
               DTS:DTSID="{C4DF775B-FA7D-432E-A70C-C6C36FA53BA4}"
@@ -859,7 +859,7 @@
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
               DTS:ColumnDelimiter="_x002C_"
-              DTS:DataType="16"
+              DTS:DataType="3"
               DTS:TextQualified="True"
               DTS:ObjectName="nkillus"
               DTS:DTSID="{85994765-657F-4C3C-B484-ED2FC360E1BA}"
@@ -867,7 +867,7 @@
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
               DTS:ColumnDelimiter="_x002C_"
-              DTS:DataType="16"
+              DTS:DataType="3"
               DTS:TextQualified="True"
               DTS:ObjectName="nkillter"
               DTS:DTSID="{42442C9A-EE0E-4FF0-9480-735716F79073}"
@@ -875,7 +875,7 @@
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
               DTS:ColumnDelimiter="_x002C_"
-              DTS:DataType="16"
+              DTS:DataType="5"
               DTS:TextQualified="True"
               DTS:ObjectName="nwound"
               DTS:DTSID="{366CF1B1-B9E0-458B-A888-2602B56F67FE}"
@@ -883,7 +883,7 @@
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
               DTS:ColumnDelimiter="_x002C_"
-              DTS:DataType="16"
+              DTS:DataType="3"
               DTS:TextQualified="True"
               DTS:ObjectName="nwoundus"
               DTS:DTSID="{E5E76DD7-60F4-4730-A7B3-1E7A6AD98B57}"
@@ -891,7 +891,7 @@
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
               DTS:ColumnDelimiter="_x002C_"
-              DTS:DataType="16"
+              DTS:DataType="3"
               DTS:TextQualified="True"
               DTS:ObjectName="nwoundte"
               DTS:DTSID="{21D3F83D-08BD-42E4-9F1D-A81D31B4C3F4}"
@@ -924,7 +924,7 @@
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
               DTS:ColumnDelimiter="_x002C_"
-              DTS:DataType="3"
+              DTS:DataType="5"
               DTS:TextQualified="True"
               DTS:ObjectName="propvalue"
               DTS:DTSID="{EB10A82C-64AC-4211-B675-06CF4D31A7D2}"
@@ -965,7 +965,7 @@
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
               DTS:ColumnDelimiter="_x002C_"
-              DTS:DataType="16"
+              DTS:DataType="3"
               DTS:TextQualified="True"
               DTS:ObjectName="nhours"
               DTS:DTSID="{5407088A-3C8F-4D37-A932-37BE443A3B57}"
@@ -973,7 +973,7 @@
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
               DTS:ColumnDelimiter="_x002C_"
-              DTS:DataType="16"
+              DTS:DataType="3"
               DTS:TextQualified="True"
               DTS:ObjectName="ndays"
               DTS:DTSID="{FD0DE739-7928-47C7-A3B1-7C76F45A61AD}"
@@ -1064,7 +1064,7 @@
             <DTS:FlatFileColumn
               DTS:ColumnType="Delimited"
               DTS:ColumnDelimiter="_x002C_"
-              DTS:DataType="16"
+              DTS:DataType="3"
               DTS:TextQualified="True"
               DTS:ObjectName="nreleased"
               DTS:DTSID="{32F6DF13-0BC6-470D-BD9E-2D3F21E16034}"
@@ -1471,17 +1471,17 @@
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[doubtterr]" />
                     <inputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Data Conversion.Inputs[Data Conversion Input].Columns[nkillter]"
-                      cachedDataType="i1"
+                      cachedDataType="i4"
                       cachedName="nkillter"
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nkillter]" />
                     <inputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Data Conversion.Inputs[Data Conversion Input].Columns[nwound]"
-                      cachedDataType="i1"
+                      cachedDataType="r8"
                       cachedName="nwound"
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nwound]" />
                     <inputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Data Conversion.Inputs[Data Conversion Input].Columns[nwoundte]"
-                      cachedDataType="i1"
+                      cachedDataType="i4"
                       cachedName="nwoundte"
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nwoundte]" />
                     <inputColumn
@@ -1501,7 +1501,7 @@
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[property]" />
                     <inputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Data Conversion.Inputs[Data Conversion Input].Columns[propvalue]"
-                      cachedDataType="i4"
+                      cachedDataType="r8"
                       cachedName="propvalue"
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[propvalue]" />
                     <inputColumn
@@ -1554,7 +1554,7 @@
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[target2]" />
                     <inputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Data Conversion.Inputs[Data Conversion Input].Columns[nkill]"
-                      cachedDataType="i1"
+                      cachedDataType="i4"
                       cachedName="nkill"
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nkill]" />
                     <inputColumn
@@ -1770,12 +1770,12 @@
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[individual]" />
                     <inputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Data Conversion.Inputs[Data Conversion Input].Columns[nperps]"
-                      cachedDataType="i1"
+                      cachedDataType="i4"
                       cachedName="nperps"
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nperps]" />
                     <inputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Data Conversion.Inputs[Data Conversion Input].Columns[nperpcap]"
-                      cachedDataType="i1"
+                      cachedDataType="r8"
                       cachedName="nperpcap"
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nperpcap]" />
                     <inputColumn
@@ -1940,12 +1940,12 @@
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[weapdetail]" />
                     <inputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Data Conversion.Inputs[Data Conversion Input].Columns[nkillus]"
-                      cachedDataType="i1"
+                      cachedDataType="i4"
                       cachedName="nkillus"
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nkillus]" />
                     <inputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Data Conversion.Inputs[Data Conversion Input].Columns[nwoundus]"
-                      cachedDataType="i1"
+                      cachedDataType="i4"
                       cachedName="nwoundus"
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nwoundus]" />
                     <inputColumn
@@ -1974,12 +1974,12 @@
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nhostkidus]" />
                     <inputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Data Conversion.Inputs[Data Conversion Input].Columns[nhours]"
-                      cachedDataType="i1"
+                      cachedDataType="i4"
                       cachedName="nhours"
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nhours]" />
                     <inputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Data Conversion.Inputs[Data Conversion Input].Columns[ndays]"
-                      cachedDataType="i1"
+                      cachedDataType="i4"
                       cachedName="ndays"
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[ndays]" />
                     <inputColumn
@@ -2046,7 +2046,7 @@
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[hostkidoutcome_txt]" />
                     <inputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Data Conversion.Inputs[Data Conversion Input].Columns[nreleased]"
-                      cachedDataType="i1"
+                      cachedDataType="i4"
                       cachedName="nreleased"
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nreleased]" />
                     <inputColumn
@@ -5725,7 +5725,7 @@
                     </outputColumn>
                     <outputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nkill]"
-                      dataType="i1"
+                      dataType="i4"
                       errorOrTruncationOperation="Conversion"
                       errorRowDisposition="IgnoreFailure"
                       externalMetadataColumnId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nkill]"
@@ -5745,7 +5745,7 @@
                     </outputColumn>
                     <outputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nkillter]"
-                      dataType="i1"
+                      dataType="i4"
                       errorOrTruncationOperation="Conversion"
                       errorRowDisposition="IgnoreFailure"
                       externalMetadataColumnId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nkillter]"
@@ -5765,7 +5765,7 @@
                     </outputColumn>
                     <outputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nwound]"
-                      dataType="i1"
+                      dataType="r8"
                       errorOrTruncationOperation="Conversion"
                       errorRowDisposition="IgnoreFailure"
                       externalMetadataColumnId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nwound]"
@@ -5785,7 +5785,7 @@
                     </outputColumn>
                     <outputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nwoundte]"
-                      dataType="i1"
+                      dataType="i4"
                       errorOrTruncationOperation="Conversion"
                       errorRowDisposition="IgnoreFailure"
                       externalMetadataColumnId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nwoundte]"
@@ -5865,7 +5865,7 @@
                     </outputColumn>
                     <outputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[propvalue]"
-                      dataType="i4"
+                      dataType="r8"
                       errorOrTruncationOperation="Conversion"
                       errorRowDisposition="IgnoreFailure"
                       externalMetadataColumnId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[propvalue]"
@@ -6825,7 +6825,7 @@
                     </outputColumn>
                     <outputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nperps]"
-                      dataType="i1"
+                      dataType="i4"
                       errorOrTruncationOperation="Conversion"
                       errorRowDisposition="IgnoreFailure"
                       externalMetadataColumnId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nperps]"
@@ -6845,7 +6845,7 @@
                     </outputColumn>
                     <outputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nperpcap]"
-                      dataType="i1"
+                      dataType="r8"
                       errorOrTruncationOperation="Conversion"
                       errorRowDisposition="IgnoreFailure"
                       externalMetadataColumnId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nperpcap]"
@@ -7339,7 +7339,7 @@
                     </outputColumn>
                     <outputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nkillus]"
-                      dataType="i1"
+                      dataType="i4"
                       errorOrTruncationOperation="Conversion"
                       errorRowDisposition="IgnoreFailure"
                       externalMetadataColumnId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nkillus]"
@@ -7359,7 +7359,7 @@
                     </outputColumn>
                     <outputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nwoundus]"
-                      dataType="i1"
+                      dataType="i4"
                       errorOrTruncationOperation="Conversion"
                       errorRowDisposition="IgnoreFailure"
                       externalMetadataColumnId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nwoundus]"
@@ -7463,7 +7463,7 @@
                     </outputColumn>
                     <outputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nhours]"
-                      dataType="i1"
+                      dataType="i4"
                       errorOrTruncationOperation="Conversion"
                       errorRowDisposition="IgnoreFailure"
                       externalMetadataColumnId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nhours]"
@@ -7483,7 +7483,7 @@
                     </outputColumn>
                     <outputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[ndays]"
-                      dataType="i1"
+                      dataType="i4"
                       errorOrTruncationOperation="Conversion"
                       errorRowDisposition="IgnoreFailure"
                       externalMetadataColumnId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[ndays]"
@@ -7715,7 +7715,7 @@
                     </outputColumn>
                     <outputColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nreleased]"
-                      dataType="i1"
+                      dataType="i4"
                       errorOrTruncationOperation="Conversion"
                       errorRowDisposition="IgnoreFailure"
                       externalMetadataColumnId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nreleased]"
@@ -8048,19 +8048,19 @@
                       name="INT_ANY" />
                     <externalMetadataColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nkill]"
-                      dataType="i1"
+                      dataType="i4"
                       name="nkill" />
                     <externalMetadataColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nkillter]"
-                      dataType="i1"
+                      dataType="i4"
                       name="nkillter" />
                     <externalMetadataColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nwound]"
-                      dataType="i1"
+                      dataType="r8"
                       name="nwound" />
                     <externalMetadataColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nwoundte]"
-                      dataType="i1"
+                      dataType="i4"
                       name="nwoundte" />
                     <externalMetadataColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[ishostkid]"
@@ -8076,7 +8076,7 @@
                       name="property" />
                     <externalMetadataColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[propvalue]"
-                      dataType="i4"
+                      dataType="r8"
                       name="propvalue" />
                     <externalMetadataColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[approxdate]"
@@ -8316,11 +8316,11 @@
                       name="individual" />
                     <externalMetadataColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nperps]"
-                      dataType="i1"
+                      dataType="i4"
                       name="nperps" />
                     <externalMetadataColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nperpcap]"
-                      dataType="i1"
+                      dataType="r8"
                       name="nperpcap" />
                     <externalMetadataColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[claimmode]"
@@ -8446,11 +8446,11 @@
                       name="weapdetail" />
                     <externalMetadataColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nkillus]"
-                      dataType="i1"
+                      dataType="i4"
                       name="nkillus" />
                     <externalMetadataColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nwoundus]"
-                      dataType="i1"
+                      dataType="i4"
                       name="nwoundus" />
                     <externalMetadataColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[propextent]"
@@ -8474,11 +8474,11 @@
                       name="nhostkidus" />
                     <externalMetadataColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nhours]"
-                      dataType="i1"
+                      dataType="i4"
                       name="nhours" />
                     <externalMetadataColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[ndays]"
-                      dataType="i1"
+                      dataType="i4"
                       name="ndays" />
                     <externalMetadataColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[divert]"
@@ -8534,7 +8534,7 @@
                       name="hostkidoutcome_txt" />
                     <externalMetadataColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[nreleased]"
-                      dataType="i1"
+                      dataType="i4"
                       name="nreleased" />
                     <externalMetadataColumn
                       refId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[addnotes]"
@@ -8759,25 +8759,25 @@
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[INT_ANY]" />
                     <inputColumn
                       refId="Package\DFT_CSV_TO_STAGING\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[nkill]"
-                      cachedDataType="i1"
+                      cachedDataType="i4"
                       cachedName="nkill"
                       externalMetadataColumnId="Package\DFT_CSV_TO_STAGING\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[nkill]"
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nkill]" />
                     <inputColumn
                       refId="Package\DFT_CSV_TO_STAGING\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[nkillter]"
-                      cachedDataType="i1"
+                      cachedDataType="i4"
                       cachedName="nkillter"
                       externalMetadataColumnId="Package\DFT_CSV_TO_STAGING\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[nkillter]"
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nkillter]" />
                     <inputColumn
                       refId="Package\DFT_CSV_TO_STAGING\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[nwound]"
-                      cachedDataType="i1"
+                      cachedDataType="r8"
                       cachedName="nwound"
                       externalMetadataColumnId="Package\DFT_CSV_TO_STAGING\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[nwound]"
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nwound]" />
                     <inputColumn
                       refId="Package\DFT_CSV_TO_STAGING\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[nwoundte]"
-                      cachedDataType="i1"
+                      cachedDataType="i4"
                       cachedName="nwoundte"
                       externalMetadataColumnId="Package\DFT_CSV_TO_STAGING\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[nwoundte]"
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[nwoundte]" />
@@ -8801,7 +8801,7 @@
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[property]" />
                     <inputColumn
                       refId="Package\DFT_CSV_TO_STAGING\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[propvalue]"
-                      cachedDataType="i4"
+                      cachedDataType="r8"
                       cachedName="propvalue"
                       externalMetadataColumnId="Package\DFT_CSV_TO_STAGING\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[propvalue]"
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[propvalue]" />
@@ -8949,6 +8949,12 @@
                       cachedName="country"
                       externalMetadataColumnId="Package\DFT_CSV_TO_STAGING\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[country]"
                       lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[country]" />
+                    <inputColumn
+                      refId="Package\DFT_CSV_TO_STAGING\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[LastModifiedDate]"
+                      cachedDataType="date"
+                      cachedName="LastModifiedDate"
+                      externalMetadataColumnId="Package\DFT_CSV_TO_STAGING\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[LastModifiedDate]"
+                      lineageId="Package\DFT_CSV_TO_STAGING\Flat File Source.Outputs[Flat File Source Output].Columns[LastModifiedDate]" />
                   </inputColumns>
                   <externalMetadataColumns
                     isUsed="True">
@@ -9662,7 +9668,7 @@ SET
     IncidentCount = ?, TotalKilled = ?, TotalWounded = ?, 
     TotalCasualties = ?, VictimCasualties = ?, TotalHostages = ?, PropertyValueUSD = ?,
     IsSuccess = ?, IsSuicide = ?, IsExtended = ?, IsPropertyDamaged = ?, 
-    IsInternational = ?, IsForeignTarget = ?, IsHostageKidnapping = ?
+    IsInternational = ?, IsForeignTarget = ?, IsHostageKidnapping = ?, ModifiedDate = GETDATE()
 WHERE EventID = ?;</property>
                 <property
                   dataType="System.Int32"
@@ -10261,6 +10267,36 @@ WHERE EventID = ?;</property>
                       cachedName="NationalityKey"
                       externalMetadataColumnId="Package\DFT_FACT_TERRORISM_INCIDENT\DEST_FACT_INSERT.Inputs[OLE DB Destination Input].ExternalColumns[NationalityKey]"
                       lineageId="Package\DFT_FACT_TERRORISM_INCIDENT\LKP_NATIONALITY.Outputs[Lookup Match Output].Columns[NationalityKey]" />
+                    <inputColumn
+                      refId="Package\DFT_FACT_TERRORISM_INCIDENT\DEST_FACT_INSERT.Inputs[OLE DB Destination Input].Columns[TotalCasualties]"
+                      cachedDataType="r8"
+                      cachedName="TotalCasualties"
+                      externalMetadataColumnId="Package\DFT_FACT_TERRORISM_INCIDENT\DEST_FACT_INSERT.Inputs[OLE DB Destination Input].ExternalColumns[TotalCasualties]"
+                      lineageId="Package\DFT_FACT_TERRORISM_INCIDENT\OLE_DB_SOURCE.Outputs[OLE DB Source Output].Columns[TotalCasualties]" />
+                    <inputColumn
+                      refId="Package\DFT_FACT_TERRORISM_INCIDENT\DEST_FACT_INSERT.Inputs[OLE DB Destination Input].Columns[VictimCasualties]"
+                      cachedDataType="r8"
+                      cachedName="VictimCasualties"
+                      externalMetadataColumnId="Package\DFT_FACT_TERRORISM_INCIDENT\DEST_FACT_INSERT.Inputs[OLE DB Destination Input].ExternalColumns[VictimCasualties]"
+                      lineageId="Package\DFT_FACT_TERRORISM_INCIDENT\OLE_DB_SOURCE.Outputs[OLE DB Source Output].Columns[VictimCasualties]" />
+                    <inputColumn
+                      refId="Package\DFT_FACT_TERRORISM_INCIDENT\DEST_FACT_INSERT.Inputs[OLE DB Destination Input].Columns[IsPropertyDamaged]"
+                      cachedDataType="bool"
+                      cachedName="IsPropertyDamaged"
+                      externalMetadataColumnId="Package\DFT_FACT_TERRORISM_INCIDENT\DEST_FACT_INSERT.Inputs[OLE DB Destination Input].ExternalColumns[IsPropertyDamaged]"
+                      lineageId="Package\DFT_FACT_TERRORISM_INCIDENT\OLE_DB_SOURCE.Outputs[OLE DB Source Output].Columns[IsPropertyDamaged]" />
+                    <inputColumn
+                      refId="Package\DFT_FACT_TERRORISM_INCIDENT\DEST_FACT_INSERT.Inputs[OLE DB Destination Input].Columns[IsInternational]"
+                      cachedDataType="bool"
+                      cachedName="IsInternational"
+                      externalMetadataColumnId="Package\DFT_FACT_TERRORISM_INCIDENT\DEST_FACT_INSERT.Inputs[OLE DB Destination Input].ExternalColumns[IsInternational]"
+                      lineageId="Package\DFT_FACT_TERRORISM_INCIDENT\OLE_DB_SOURCE.Outputs[OLE DB Source Output].Columns[IsInternational]" />
+                    <inputColumn
+                      refId="Package\DFT_FACT_TERRORISM_INCIDENT\DEST_FACT_INSERT.Inputs[OLE DB Destination Input].Columns[IsHostageKidnapping]"
+                      cachedDataType="bool"
+                      cachedName="IsHostageKidnapping"
+                      externalMetadataColumnId="Package\DFT_FACT_TERRORISM_INCIDENT\DEST_FACT_INSERT.Inputs[OLE DB Destination Input].ExternalColumns[IsHostageKidnapping]"
+                      lineageId="Package\DFT_FACT_TERRORISM_INCIDENT\OLE_DB_SOURCE.Outputs[OLE DB Source Output].Columns[IsHostageKidnapping]" />
                   </inputColumns>
                   <externalMetadataColumns
                     isUsed="True">
@@ -11603,18 +11639,18 @@ where [refTable].[WeaponTypeID] = ? and [refTable].[WeaponSubTypeID] = ?</proper
     -- 8. CÁC CỘT MEASURES ĐỊNH LƯỢNG (Đã khử các giá trị âm -9, -99 thành 0)
     1 AS IncidentCount,
     COALESCE(CASE WHEN nkill &gt; 0 THEN nkill ELSE 0 END, 0) AS TotalKilled,
-    COALESCE(CASE WHEN nwound &gt; 0 THEN nwound ELSE 0 END, 0) AS TotalWounded,
+    COALESCE(CASE WHEN nwound &gt; 0 THEN ROUND(nwound, 0) ELSE 0 END, 0) AS TotalWounded,
     
     -- TotalCasualties = Tổng người chết + Tổng người bị thương
     (COALESCE(CASE WHEN nkill &gt; 0 THEN nkill ELSE 0 END, 0) + 
-     COALESCE(CASE WHEN nwound &gt; 0 THEN nwound ELSE 0 END, 0)) AS TotalCasualties,
+     COALESCE(CASE WHEN nwound &gt; 0 THEN ROUND(nwound, 0) ELSE 0 END, 0)) AS TotalCasualties,
     
     -- VictimCasualties = Max(0, Chết - Kẻ khủng bố chết) + Max(0, Bị thương - Kẻ khủng bố bị thương)
     (CASE WHEN (COALESCE(CASE WHEN nkill &gt; 0 THEN nkill ELSE 0 END, 0) - COALESCE(CASE WHEN nkillter &gt; 0 THEN nkillter ELSE 0 END, 0)) &gt; 0 
           THEN (COALESCE(CASE WHEN nkill &gt; 0 THEN nkill ELSE 0 END, 0) - COALESCE(CASE WHEN nkillter &gt; 0 THEN nkillter ELSE 0 END, 0)) 
           ELSE 0 END) +
-    (CASE WHEN (COALESCE(CASE WHEN nwound &gt; 0 THEN nwound ELSE 0 END, 0) - COALESCE(CASE WHEN nwoundte &gt; 0 THEN nwoundte ELSE 0 END, 0)) &gt; 0 
-          THEN (COALESCE(CASE WHEN nwound &gt; 0 THEN nwound ELSE 0 END, 0) - COALESCE(CASE WHEN nwoundte &gt; 0 THEN nwoundte ELSE 0 END, 0)) 
+    (CASE WHEN (COALESCE(CASE WHEN nwound &gt; 0 THEN ROUND(nwound, 0) ELSE 0 END, 0) - COALESCE(CASE WHEN nwoundte &gt; 0 THEN nwoundte ELSE 0 END, 0)) &gt; 0 
+          THEN (COALESCE(CASE WHEN nwound &gt; 0 THEN ROUND(nwound, 0) ELSE 0 END, 0) - COALESCE(CASE WHEN nwoundte &gt; 0 THEN nwoundte ELSE 0 END, 0)) 
           ELSE 0 END) AS VictimCasualties,
           
     COALESCE(CASE WHEN nhostkid &gt; 0 THEN nhostkid ELSE 0 END, 0) AS TotalHostages,
@@ -12345,7 +12381,7 @@ WHERE LastModifiedDate &gt; ? AND LastModifiedDate &lt;= ?</property>
       <DTS:ObjectData>
         <SQLTask:SqlTaskData
           SQLTask:Connection="{4012E65D-E235-4F5F-A2A3-7745970FB1F5}"
-          SQLTask:SqlStatementSource="SELECT '1970-01-01' AS LSET, DATEADD(day, 1, GETDATE()) AS CET &#xA;FROM dbo.ETL_Metadata &#xA;WHERE PackageName = 'GTD_FULL_DDS_ETL';"
+          SQLTask:SqlStatementSource="SELECT LSET, CASE WHEN CET &gt; LSET AND CET &lt;= GETDATE() THEN CET ELSE GETDATE() END AS CET &#xA;FROM dbo.ETL_Metadata &#xA;WHERE PackageName = 'GTD_FULL_DDS_ETL';"
           SQLTask:ResultType="ResultSetType_SingleRow" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
           <SQLTask:ResultBinding
             SQLTask:ResultName="0"
@@ -12757,6 +12793,13 @@ WHERE AttackTypeID = ?;</property>
                           cachedName="AttackTypeName"
                           externalMetadataColumnId="Package\SEQ_LOAD_DIMENSIONS\DFT_DIM_ATTACK\OLE_DB_DESTINATION.Inputs[OLE DB Destination Input].ExternalColumns[AttackTypeName]"
                           lineageId="Package\SEQ_LOAD_DIMENSIONS\DFT_DIM_ATTACK\OLE_DB_SOURCE.Outputs[OLE DB Source Output].Columns[AttackTypeName]" />
+                        <inputColumn
+                          refId="Package\SEQ_LOAD_DIMENSIONS\DFT_DIM_ATTACK\OLE_DB_DESTINATION.Inputs[OLE DB Destination Input].Columns[SecurityRisk]"
+                          cachedDataType="wstr"
+                          cachedLength="30"
+                          cachedName="SecurityRisk"
+                          externalMetadataColumnId="Package\SEQ_LOAD_DIMENSIONS\DFT_DIM_ATTACK\OLE_DB_DESTINATION.Inputs[OLE DB Destination Input].ExternalColumns[SecurityRisk]"
+                          lineageId="Package\SEQ_LOAD_DIMENSIONS\DFT_DIM_ATTACK\OLE_DB_SOURCE.Outputs[OLE DB Source Output].Columns[SecurityRisk]" />
                       </inputColumns>
                       <externalMetadataColumns
                         isUsed="True">
@@ -14174,6 +14217,13 @@ WHERE CountryID = ? AND ProvState = ? AND City = ?;</property>
                           cachedName="Longitude"
                           externalMetadataColumnId="Package\SEQ_LOAD_DIMENSIONS\DFT_DIM_LOCATION\OLE_DB_DESTINATION.Inputs[OLE DB Destination Input].ExternalColumns[Longitude]"
                           lineageId="Package\SEQ_LOAD_DIMENSIONS\DFT_DIM_LOCATION\OLE_DB_SOURCE.Outputs[OLE DB Source Output].Columns[Longitude]" />
+                        <inputColumn
+                          refId="Package\SEQ_LOAD_DIMENSIONS\DFT_DIM_LOCATION\OLE_DB_DESTINATION.Inputs[OLE DB Destination Input].Columns[VicinityType]"
+                          cachedDataType="wstr"
+                          cachedLength="20"
+                          cachedName="VicinityType"
+                          externalMetadataColumnId="Package\SEQ_LOAD_DIMENSIONS\DFT_DIM_LOCATION\OLE_DB_DESTINATION.Inputs[OLE DB Destination Input].ExternalColumns[VicinityType]"
+                          lineageId="Package\SEQ_LOAD_DIMENSIONS\DFT_DIM_LOCATION\OLE_DB_SOURCE.Outputs[OLE DB Source Output].Columns[VicinityType]" />
                       </inputColumns>
                       <externalMetadataColumns
                         isUsed="True">
@@ -15532,6 +15582,20 @@ WHERE GroupName = ? AND ClaimedStatus = ?;</property>
                           cachedName="GroupName"
                           externalMetadataColumnId="Package\SEQ_LOAD_DIMENSIONS\DFT_DIM_PERPETRATOR\OLE_DB_DESTINATION.Inputs[OLE DB Destination Input].ExternalColumns[GroupName]"
                           lineageId="Package\SEQ_LOAD_DIMENSIONS\DFT_DIM_PERPETRATOR\OLE_DB_SOURCE.Outputs[OLE DB Source Output].Columns[GroupName]" />
+                        <inputColumn
+                          refId="Package\SEQ_LOAD_DIMENSIONS\DFT_DIM_PERPETRATOR\OLE_DB_DESTINATION.Inputs[OLE DB Destination Input].Columns[IsIdentifiedGroup]"
+                          cachedDataType="wstr"
+                          cachedLength="30"
+                          cachedName="IsIdentifiedGroup"
+                          externalMetadataColumnId="Package\SEQ_LOAD_DIMENSIONS\DFT_DIM_PERPETRATOR\OLE_DB_DESTINATION.Inputs[OLE DB Destination Input].ExternalColumns[IsIdentifiedGroup]"
+                          lineageId="Package\SEQ_LOAD_DIMENSIONS\DFT_DIM_PERPETRATOR\OLE_DB_SOURCE.Outputs[OLE DB Source Output].Columns[IsIdentifiedGroup]" />
+                        <inputColumn
+                          refId="Package\SEQ_LOAD_DIMENSIONS\DFT_DIM_PERPETRATOR\OLE_DB_DESTINATION.Inputs[OLE DB Destination Input].Columns[ClaimedStatus]"
+                          cachedDataType="wstr"
+                          cachedLength="20"
+                          cachedName="ClaimedStatus"
+                          externalMetadataColumnId="Package\SEQ_LOAD_DIMENSIONS\DFT_DIM_PERPETRATOR\OLE_DB_DESTINATION.Inputs[OLE DB Destination Input].ExternalColumns[ClaimedStatus]"
+                          lineageId="Package\SEQ_LOAD_DIMENSIONS\DFT_DIM_PERPETRATOR\OLE_DB_SOURCE.Outputs[OLE DB Source Output].Columns[ClaimedStatus]" />
                       </inputColumns>
                       <externalMetadataColumns
                         isUsed="True">
@@ -17983,15 +18047,9 @@ GROUP BY
       <DTS:ObjectData>
         <SQLTask:SqlTaskData
           SQLTask:Connection="{4012E65D-E235-4F5F-A2A3-7745970FB1F5}"
-          SQLTask:SqlStatementSource="UPDATE dbo.ETL_Metadata&#xA;SET LSET = '1970-01-01', CET = GETDATE()&#xA;WHERE PackageName = 'GTD_FULL_DDS_ETL';" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
+          SQLTask:SqlStatementSource="UPDATE dbo.ETL_Metadata&#xA;SET LSET = ?, CET = '1970-01-01'&#xA;WHERE PackageName = 'GTD_FULL_DDS_ETL';" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask">
           <SQLTask:ParameterBinding
             SQLTask:ParameterName="0"
-            SQLTask:DtsVariableName="User::var_CET"
-            SQLTask:ParameterDirection="Input"
-            SQLTask:DataType="7"
-            SQLTask:ParameterSize="-1" />
-          <SQLTask:ParameterBinding
-            SQLTask:ParameterName="1"
             SQLTask:DtsVariableName="User::var_CET"
             SQLTask:ParameterDirection="Input"
             SQLTask:DataType="7"

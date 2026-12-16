@@ -11,9 +11,9 @@ Tables and Columns:
 1. data_warehouse.Fact_Terrorism_Incident (
    EventID BIGINT, DateKey INT, LocationKey INT, TargetKey INT,
    WeaponKey INT, NationalityKey INT, AttackKey INT, PerpetratorKey INT,
-   IncidentCount INT, TotalKilled FLOAT, TotalWounded FLOAT,
-   TotalCasualties FLOAT, VictimCasualties FLOAT, TotalHostages FLOAT,
-   PropertyValueUSD FLOAT,
+   IncidentCount INT, TotalKilled INT, TotalWounded INT,
+   TotalCasualties INT (= TotalKilled + TotalWounded), VictimCasualties INT (không tính thủ phạm),
+   TotalHostages INT, PropertyValueUSD NUMERIC (USD),
    IsSuccess BIT, IsSuicide BIT, IsExtended BIT, IsPropertyDamaged BIT,
    IsInternational BIT, IsForeignTarget BIT, IsHostageKidnapping BIT
 )
@@ -24,12 +24,13 @@ Tables and Columns:
 3. data_warehouse.Dim_Location (
    LocationKey INT, RegionID INT, RegionName NVARCHAR, CountryID INT,
    CountryName NVARCHAR, ProvState NVARCHAR, City NVARCHAR,
-   Latitude NUMERIC, Longitude NUMERIC, VicinityType NVARCHAR
+   Latitude FLOAT, Longitude FLOAT, VicinityType NVARCHAR,
+   EffectiveDate DATETIME, EndDate DATETIME, IsCurrent BIT
 )
 4. data_warehouse.Dim_Target (
    TargetKey INT, TargetTypeID INT, TargetTypeName NVARCHAR,
    TargetSubTypeID INT, TargetSubTypeName NVARCHAR, TourismSector NVARCHAR,
-   ValidFrom DATETIME, ValidTo DATETIME, IsCurrent BIT
+   EffectiveDate DATETIME, EndDate DATETIME, IsCurrent BIT
 )
 5. data_warehouse.Dim_Attack (
    AttackKey INT, AttackTypeID INT, AttackTypeName NVARCHAR, SecurityRisk NVARCHAR
@@ -46,20 +47,21 @@ Tables and Columns:
    NationalityKey INT, NationalityID INT, NationalityName NVARCHAR
 )
 9. dbo.bad_data (dòng dữ liệu bị loại khỏi ETL)
-   (BadDataID BIGINT, LogID INT, RuleCode VARCHAR, RuleName NVARCHAR, EventID BIGINT,
-   IYear INT, CountryTxt NVARCHAR, GName NVARCHAR, RejectReason NVARCHAR, RejectedAt DATETIME)
+   (BadDataID BIGINT, RunID UNIQUEIDENTIFIER, LogID INT, RuleCode VARCHAR, RuleName NVARCHAR, EventID BIGINT,
+   IYear INT, CountryTxt NVARCHAR, GName NVARCHAR, RejectReason NVARCHAR, RawRowJSON NVARCHAR, RejectedAt DATETIME)
 10. dbo.ETL_DQ_Result (kết quả từng rule mỗi lần chạy)
-   (RuleCode VARCHAR, RuleName NVARCHAR, Action VARCHAR, RowsChecked INT, RowsFailed INT,
-   Outcome NVARCHAR, ExecutedAt DATETIME)
+   (ResultID BIGINT, RunID UNIQUEIDENTIFIER, LogID INT, RuleCode VARCHAR, RuleName NVARCHAR, Action VARCHAR,
+   RowsChecked INT, RowsFailed INT, Outcome NVARCHAR, ErrorMessage NVARCHAR, ExecutedAt DATETIME)
 11. dbo.KPI_Definition (định nghĩa KPI có phiên bản; EffectiveTo IS NULL = đang dùng)
-   (KPICode VARCHAR, Version INT, KPIName NVARCHAR, Expression NVARCHAR, Description NVARCHAR,
-   ChangeNote NVARCHAR, EffectiveFrom DATETIME, EffectiveTo DATETIME)
+   (KPIID INT, KPICode VARCHAR, Version INT, KPIName NVARCHAR, Expression NVARCHAR, FilterCondition NVARCHAR,
+   Unit NVARCHAR, Description NVARCHAR, ChangeNote NVARCHAR, EffectiveFrom DATETIME, EffectiveTo DATETIME, IsActive BIT)
 12. dbo.KPI_Result (giá trị KPI theo từng phiên bản định nghĩa)
-   (KPICode VARCHAR, Version INT, KPIValue DECIMAL, CalculatedAt DATETIME)
+   (ResultID BIGINT, KPICode VARCHAR, Version INT, KPIValue DECIMAL, YearFrom INT, YearTo INT, CalculatedAt DATETIME)
 
 Rules:
 - Use T-SQL syntax (TOP N instead of LIMIT).
 - Always cast BIT columns to INT before SUM (e.g., SUM(CAST(f.IsSuccess AS INT))).
+- Dim_Location và Dim_Target có cột IsCurrent (lịch sử SCD); khi chỉ cần bản hiện hành thì lọc IsCurrent = 1.
 - Tourism & Aviation incidents exclude TourismSector = N'Non-Tourism Baseline'.
 """
 

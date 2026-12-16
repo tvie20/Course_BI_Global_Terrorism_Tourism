@@ -262,9 +262,10 @@ def extract_dashboard_3_metrics(conn: Any) -> dict[str, Any]:
         ) AS tourism_share_pct,
         ROUND(100.0 * SUM(CAST(f.IsInternational AS INT)) / NULLIF(CAST(COUNT(*) AS FLOAT), 0), 2) AS international_rate_pct,
         ROUND(100.0 * SUM(CAST(f.IsExtended AS INT)) / NULLIF(CAST(COUNT(*) AS FLOAT), 0), 2) AS extended_rate_pct,
-        ROUND(100.0 * SUM(CAST(f.IsHostageKidnapping AS INT)) / NULLIF(CAST(COUNT(*) AS FLOAT), 0), 2) AS hostage_hijacking_rate_pct
+        ROUND(100.0 * SUM(CASE WHEN f.IsHostageKidnapping = 1 OR a.AttackTypeName = 'Hijacking' THEN 1 ELSE 0 END) / NULLIF(CAST(COUNT(*) AS FLOAT), 0), 2) AS hostage_hijacking_rate_pct
     FROM data_warehouse.Fact_Terrorism_Incident f
     JOIN data_warehouse.Dim_Target t ON f.TargetKey = t.TargetKey
+    JOIN data_warehouse.Dim_Attack a ON f.AttackKey = a.AttackKey
     """
 
     by_vicinity_sql = """
@@ -284,9 +285,10 @@ def extract_dashboard_3_metrics(conn: Any) -> dict[str, Any]:
         d.Decade AS decade,
         SUM(CAST(f.IncidentCount AS BIGINT)) AS total_incidents,
         ROUND(SUM(ISNULL(f.TotalHostages, 0)), 2) AS total_hostages,
-        ROUND(100.0 * SUM(CAST(f.IsHostageKidnapping AS INT)) / NULLIF(CAST(COUNT(*) AS FLOAT), 0), 2) AS hostage_hijacking_rate_pct
+        ROUND(100.0 * SUM(CASE WHEN f.IsHostageKidnapping = 1 OR a.AttackTypeName = 'Hijacking' THEN 1 ELSE 0 END) / NULLIF(CAST(COUNT(*) AS FLOAT), 0), 2) AS hostage_hijacking_rate_pct
     FROM data_warehouse.Fact_Terrorism_Incident f
     JOIN data_warehouse.Dim_Date d ON f.DateKey = d.DateKey
+    JOIN data_warehouse.Dim_Attack a ON f.AttackKey = a.AttackKey
     GROUP BY d.Decade
     ORDER BY d.Decade ASC
     """
